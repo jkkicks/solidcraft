@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="640" viewBox="0 0 1260 640">
+<rect x="0" y="0" width="1260" height="640" fill="white"/>
+<text x="10.0" y="60.0" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#000000">In place</text>
+<rect x="20.0" y="325.0" width="360.0" height="10.0" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<polygon points="20.0,335.0 380.0,335.0 380.0,325.0 20.0,325.0" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="20.0,335.0 380.0,335.0 380.0,325.0 20.0,325.0" fill="none" stroke="#1f6fb2" stroke-width="3.0"/>
+<circle cx="200.0" cy="315.0" r="8.0" fill="white" stroke="#000000" stroke-width="1.5"/>
+<circle cx="200.0" cy="315.0" r="2.0" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="10.0" y="520.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">The cell lies along the axes: its box is the cell itself,</text>
+<text x="10.0" y="540.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">and the ball, outside it, is proved clear by that one box.</text>
+<text x="430.0" y="60.0" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#000000">Turned 37°, cut in four</text>
+<rect x="477.8" y="386.2" width="73.4" height="56.2" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="476.2" y="384.2" width="73.4" height="56.2" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="474.7" y="382.2" width="73.4" height="56.2" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="473.2" y="380.2" width="73.4" height="56.2" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="549.6" y="332.0" width="73.4" height="56.2" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="548.1" y="330.0" width="73.4" height="56.2" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="546.6" y="328.0" width="73.4" height="56.2" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="545.1" y="326.0" width="73.4" height="56.2" fill="#dce9f5" fill-opacity="0.55" stroke="#555555" stroke-width="1.2"/>
+<rect x="621.5" y="277.8" width="73.4" height="56.2" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="620.0" y="275.8" width="73.4" height="56.2" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="618.5" y="273.8" width="73.4" height="56.2" fill="#dce9f5" fill-opacity="0.55" stroke="#555555" stroke-width="1.2"/>
+<rect x="617.0" y="271.8" width="73.4" height="56.2" fill="#dce9f5" fill-opacity="0.55" stroke="#555555" stroke-width="1.2"/>
+<rect x="693.4" y="223.7" width="73.4" height="56.2" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="691.9" y="221.7" width="73.4" height="56.2" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="690.4" y="219.7" width="73.4" height="56.2" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="688.9" y="217.7" width="73.4" height="56.2" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<polygon points="479.3,442.3 551.1,388.2 549.6,386.2 477.8,440.3" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="477.8,440.3 549.6,386.2 548.1,384.2 476.2,438.3" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="476.2,438.3 548.1,384.2 546.6,382.2 474.7,436.3" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="474.7,436.3 546.6,382.2 545.1,380.2 473.2,434.3" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="551.1,388.2 623.0,334.0 621.5,332.0 549.6,386.2" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="549.6,386.2 621.5,332.0 620.0,330.0 548.1,384.2" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="548.1,384.2 620.0,330.0 618.5,328.0 546.6,382.2" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="546.6,382.2 618.5,328.0 617.0,326.0 545.1,380.2" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="623.0,334.0 694.9,279.8 693.4,277.8 621.5,332.0" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="621.5,332.0 693.4,277.8 691.9,275.8 620.0,330.0" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="620.0,330.0 691.9,275.8 690.4,273.8 618.5,328.0" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="618.5,328.0 690.4,273.8 688.9,271.8 617.0,326.0" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="694.9,279.8 766.8,225.7 765.3,223.7 693.4,277.8" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="693.4,277.8 765.3,223.7 763.8,221.7 691.9,275.8" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="691.9,275.8 763.8,221.7 762.2,219.7 690.4,273.8" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="690.4,273.8 762.2,219.7 760.7,217.7 688.9,271.8" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="479.3,442.3 766.8,225.7 760.7,217.7 473.2,434.3" fill="none" stroke="#1f6fb2" stroke-width="3.0"/>
+<circle cx="611.0" cy="318.0" r="8.0" fill="white" stroke="#000000" stroke-width="1.5"/>
+<circle cx="611.0" cy="318.0" r="2.0" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="430.0" y="520.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">16 boxes after two four-way cuts: each piece is still long,</text>
+<text x="430.0" y="540.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">so its box is wide, and 3 boxes still meet the ball. Half the</text>
+<text x="430.0" y="560.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">cuts go across the narrow side, where they do not help.</text>
+<text x="850.0" y="60.0" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#000000">Turned 37°, cut along</text>
+<rect x="893.2" y="420.8" width="24.0" height="21.5" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="911.2" y="407.3" width="24.0" height="21.5" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="929.2" y="393.7" width="24.0" height="21.5" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="947.1" y="380.2" width="24.0" height="21.5" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="965.1" y="366.6" width="24.0" height="21.5" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="983.1" y="353.1" width="24.0" height="21.5" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="1001.1" y="339.5" width="24.0" height="21.5" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="1019.0" y="326.0" width="24.0" height="21.5" fill="#dce9f5" fill-opacity="0.55" stroke="#555555" stroke-width="1.2"/>
+<rect x="1037.0" y="312.5" width="24.0" height="21.5" fill="#dce9f5" fill-opacity="0.55" stroke="#555555" stroke-width="1.2"/>
+<rect x="1055.0" y="298.9" width="24.0" height="21.5" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="1072.9" y="285.4" width="24.0" height="21.5" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="1090.9" y="271.8" width="24.0" height="21.5" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="1108.9" y="258.3" width="24.0" height="21.5" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="1126.8" y="244.8" width="24.0" height="21.5" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="1144.8" y="231.2" width="24.0" height="21.5" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<rect x="1162.8" y="217.7" width="24.0" height="21.5" fill="#dce9f5" fill-opacity="0.55" stroke="#999999" stroke-width="0.8"/>
+<polygon points="899.3,442.3 917.2,428.8 911.2,420.8 893.2,434.3" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="917.2,428.8 935.2,415.2 929.2,407.3 911.2,420.8" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="935.2,415.2 953.2,401.7 947.1,393.7 929.2,407.3" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="953.2,401.7 971.1,388.2 965.1,380.2 947.1,393.7" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="971.1,388.2 989.1,374.6 983.1,366.6 965.1,380.2" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="989.1,374.6 1007.1,361.1 1001.1,353.1 983.1,366.6" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="1007.1,361.1 1025.0,347.5 1019.0,339.5 1001.1,353.1" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="1025.0,347.5 1043.0,334.0 1037.0,326.0 1019.0,339.5" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="1043.0,334.0 1061.0,320.5 1055.0,312.5 1037.0,326.0" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="1061.0,320.5 1078.9,306.9 1072.9,298.9 1055.0,312.5" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="1078.9,306.9 1096.9,293.4 1090.9,285.4 1072.9,298.9" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="1096.9,293.4 1114.9,279.8 1108.9,271.8 1090.9,285.4" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="1114.9,279.8 1132.9,266.3 1126.8,258.3 1108.9,271.8" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="1132.9,266.3 1150.8,252.7 1144.8,244.8 1126.8,258.3" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="1150.8,252.7 1168.8,239.2 1162.8,231.2 1144.8,244.8" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="1168.8,239.2 1186.8,225.7 1180.7,217.7 1162.8,231.2" fill="#f0f0f0" stroke="#1f6fb2" stroke-width="1.0"/>
+<polygon points="899.3,442.3 1186.8,225.7 1180.7,217.7 893.2,434.3" fill="none" stroke="#1f6fb2" stroke-width="3.0"/>
+<circle cx="1031.0" cy="318.0" r="8.0" fill="white" stroke="#000000" stroke-width="1.5"/>
+<circle cx="1031.0" cy="318.0" r="2.0" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="850.0" y="520.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">16 boxes after four cuts along the longer side: each box is</text>
+<text x="850.0" y="540.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">small, and 2 still meet the ball, to be cut in two, not four.</text>
+<text x="10.0" y="105.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">ball (vertex tolerance)</text>
+<line x1="120.0" y1="112.0" x2="197.0" y2="304.0" stroke="#999999" stroke-width="1.0"/>
+<text x="10.0" y="455.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">cell of a long thin surface, seen from above</text>
+<line x1="120.0" y1="443.0" x2="150.0" y2="337.0" stroke="#999999" stroke-width="1.0"/>
+<text x="430.0" y="105.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">axis boxes of its pieces</text>
+<line x1="520.0" y1="112.0" x2="700.0" y2="222.0" stroke="#999999" stroke-width="1.0"/>
+<text x="10.0" y="605.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">Case in code: a ball of radius 0.009 centred 0.01 outside a round wall of radius 2 and length 100. In place the wall's box proves it.</text>
+<text x="10.0" y="623.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">Turned 37° and moved: cut in four, the proof runs out at its 512 boxes; cut along the longer side, it proves the ball clear in 200.</text>
+</svg>
