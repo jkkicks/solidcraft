@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="600" viewBox="0 0 1260 600">
+<rect width="1260" height="600" fill="#ffffff"/>
+<text x="10.0" y="40.0" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#000000">1. Before: the end a hair past the line</text>
+<rect x="30.0" y="150.0" width="560.0" height="320.0" fill="#f0f0f0" stroke="#999999" stroke-width="1.0"/>
+<line x1="20.0" y1="150.0" x2="600.0" y2="150.0" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+<text x="38.0" y="172.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000000">v = 1: the round's edge (above it, outside the face)</text>
+<line x1="430.0" y1="90.0" x2="430.0" y2="480.0" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6,5"/>
+<text x="430.0" y="82.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#000000">u_k: the net's C0 line (knot x3)</text>
+<text x="442.0" y="456.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">arriving side</text>
+<text x="418.0" y="456.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#555555">far side</text>
+<path d="M 546.4 212.7 L 480.6 188.8" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 480.6 188.8 C 452.4 178.5 425.7 154.2 396.0 150.0" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="396.0" cy="150.0" r="6" fill="#1f6fb2"/>
+<line x1="396.0" y1="150.0" x2="273.8" y2="105.5" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-dasharray="5,4"/>
+<line x1="273.8" y1="105.5" x2="280.9" y2="114.0" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
+<line x1="273.8" y1="105.5" x2="284.7" y2="103.6" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
+<line x1="396.0" y1="150.0" x2="267.3" y2="131.9" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
+<line x1="267.3" y1="131.9" x2="275.9" y2="138.7" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
+<line x1="267.3" y1="131.9" x2="277.5" y2="127.8" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
+<text x="265.8" y="109.5" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#000000">arriving side's tangent: 0.2140</text>
+<text x="259.3" y="135.9" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#000000">far side's, as the drop took it: 0.2113</text>
+<line x1="396.0" y1="136.0" x2="430.0" y2="136.0" stroke="#555555" stroke-width="1.5" stroke-linecap="round"/>
+<text x="438.0" y="140.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">3.0e-10 past the line</text>
+<text x="416.0" y="300.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="#000000">the last piece turns to meet the</text>
+<text x="416.0" y="318.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="#000000">far side's tangent: radius 3.49e-4</text>
+<line x1="418.0" y1="290.0" x2="476.6" y2="194.8" stroke="#555555" stroke-width="1" stroke-linecap="round"/>
+<text x="586.4" y="234.7" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="#000000">the crease's trim</text>
+<text x="300.0" y="510.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#555555">u</text>
+<text x="16.0" y="310.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="#555555">v</text>
+<text x="650.0" y="40.0" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#000000">2. After: the end put on the line</text>
+<rect x="670.0" y="150.0" width="560.0" height="320.0" fill="#f0f0f0" stroke="#999999" stroke-width="1.0"/>
+<line x1="660.0" y1="150.0" x2="1240.0" y2="150.0" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+<text x="678.0" y="172.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000000">v = 1: the round's edge (above it, outside the face)</text>
+<line x1="1070.0" y1="90.0" x2="1070.0" y2="480.0" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6,5"/>
+<text x="1070.0" y="82.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#000000">u_k: the net's C0 line (knot x3)</text>
+<text x="1082.0" y="456.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">arriving side</text>
+<text x="1058.0" y="456.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#555555">far side</text>
+<path d="M 1220.4 204.7 L 1070.0 150.0" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1070.0" cy="150.0" r="6" fill="#1f6fb2"/>
+<line x1="1070.0" y1="150.0" x2="947.8" y2="105.5" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
+<line x1="947.8" y1="105.5" x2="954.9" y2="114.0" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
+<line x1="947.8" y1="105.5" x2="958.7" y2="103.6" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
+<text x="939.8" y="109.5" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#000000">its own side's tangent: 0.2140</text>
+<text x="1010.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="#000000">the end put on the line</text>
+<line x1="1012.0" y1="225.0" x2="1063.0" y2="156.0" stroke="#555555" stroke-width="1" stroke-linecap="round"/>
+<text x="1056.0" y="300.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="#000000">the last piece keeps its own</text>
+<text x="1056.0" y="318.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="#000000">side's tangent: no bend</text>
+<line x1="1058.0" y1="290.0" x2="1124.4" y2="176.5" stroke="#555555" stroke-width="1" stroke-linecap="round"/>
+<text x="1224.4" y="234.7" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="#000000">the crease's trim</text>
+<text x="940.0" y="510.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#555555">u</text>
+<text x="656.0" y="310.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="#555555">v</text>
+<text x="20.0" y="575.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">Drawn by hand, exaggerated (not to scale). Fixture #17016: the end 3.0e-10 past u_k; S_u turns about 0.2 degrees there; radius 3.49e-4 against the check's 3.998e-4.</text>
+</svg>
