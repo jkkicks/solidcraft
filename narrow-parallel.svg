@@ -1,111 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="900" viewBox="0 0 1260 900">
-<rect width="1260" height="900" fill="#ffffff"/>
-<text x="30.0" y="40.0" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#000000">1. Read from the first parallel</text>
-<text x="30.0" y="64.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">a hair off the pole, radius r: the rounding tilts it, and the axis with it</text>
-<text x="30.0" y="100.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#000000">From the side</text>
-<circle cx="215.0" cy="290.0" r="150.0" fill="#f0f0f0" stroke="#999999" stroke-width="1"/>
-<line x1="65.0" y1="290.0" x2="365.0" y2="290.0" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 5"/>
-<path d="M 257.1 146.0 A 150.0 150.0 0 0 1 359.9 328.8" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round"/>
-<path d="M 70.1 328.8 A 150.0 150.0 0 0 1 172.9 146.0" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round"/>
-<rect x="167.9" y="139.4" width="10" height="13.2" fill="#dce9f5" stroke="#1f6fb2" stroke-width="0.8"/>
-<rect x="252.1" y="139.4" width="10" height="13.2" fill="#dce9f5" stroke="#1f6fb2" stroke-width="0.8"/>
-<line x1="215.0" y1="454.0" x2="215.0" y2="106.0" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 5"/>
-<line x1="172.9" y1="139.4" x2="257.1" y2="152.6" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
-<line x1="215.0" y1="290.0" x2="242.6" y2="114.0" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
-<polygon points="243.8,106.0 246.6,117.6 237.7,116.2" fill="#000000"/>
-<circle cx="215.0" cy="290.0" r="3.5" fill="#555555" stroke="#555555" stroke-width="1"/>
-<text x="205.0" y="308.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#555555">O</text>
-<line x1="394.0" y1="119.0" x2="245.7" y2="120.0" stroke="#999999" stroke-width="0.8" stroke-linecap="round"/>
-<text x="400.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000000">the axis as read</text>
-<text x="400.0" y="141.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">the fitted normal, turned</text>
-<text x="400.0" y="158.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">by eps L / r</text>
-<line x1="394.0" y1="185.0" x2="263.1" y2="148.0" stroke="#999999" stroke-width="0.8" stroke-linecap="round"/>
-<text x="400.0" y="190.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000000">the first parallel, fitted</text>
-<text x="400.0" y="207.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">its points carry eps L</text>
-<line x1="394.0" y1="290.0" x2="369.0" y2="290.0" stroke="#999999" stroke-width="0.8" stroke-linecap="round"/>
-<text x="400.0" y="295.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000000">equator</text>
-<line x1="394.0" y1="380.0" x2="363.9" y2="325.8" stroke="#999999" stroke-width="0.8" stroke-linecap="round"/>
-<text x="400.0" y="385.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000000">the patch</text>
-<text x="30.0" y="500.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#000000">Along the axis</text>
-<circle cx="215.0" cy="680.0" r="150.0" fill="#f0f0f0" stroke="#999999" stroke-width="1.5" stroke-dasharray="6 5"/>
-<circle cx="215.0" cy="680.0" r="42.1" fill="none" stroke="#1f6fb2" stroke-width="3"/>
-<line x1="215.0" y1="680.0" x2="215.0" y2="830.0" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 5"/>
-<line x1="237.6" y1="680.0" x2="215.0" y2="722.1" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
-<line x1="215.0" y1="680.0" x2="144.1" y2="812.2" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
-<path d="M 215.0 830.0 A 150.0 150.0 0 0 1 144.1 812.2" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
-<circle cx="215.0" cy="680.0" r="3.5" fill="#555555" stroke="#555555" stroke-width="1"/>
-<text x="205.0" y="672.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#555555">O</text>
-<circle cx="237.6" cy="680.0" r="3.5" fill="#000000" stroke="#000000" stroke-width="1"/>
-<circle cx="215.0" cy="722.1" r="3.5" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="1"/>
-<circle cx="215.0" cy="830.0" r="3.5" fill="#555555" stroke="#555555" stroke-width="1"/>
-<circle cx="144.1" cy="812.2" r="3.5" fill="#000000" stroke="#000000" stroke-width="1"/>
-<line x1="394.0" y1="595.0" x2="242.6" y2="678.0" stroke="#999999" stroke-width="0.8" stroke-linecap="round"/>
-<text x="400.0" y="600.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000000">its centre as read</text>
-<text x="400.0" y="617.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">off by eps L R / r, so P's</text>
-<text x="400.0" y="634.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">longitude is off by</text>
-<text x="400.0" y="651.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">eps L R / r²</text>
-<line x1="394.0" y1="710.0" x2="220.0" y2="722.1" stroke="#999999" stroke-width="0.8" stroke-linecap="round"/>
-<text x="400.0" y="715.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000000">P, a point of the parallel</text>
-<line x1="394.0" y1="785.0" x2="220.0" y2="831.0" stroke="#999999" stroke-width="0.8" stroke-linecap="round"/>
-<text x="400.0" y="790.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000000">the point at the equator</text>
-<text x="400.0" y="807.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">same longitude, laid off from O:</text>
-<text x="400.0" y="824.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">moves by eps L (R / r)²</text>
-<text x="660.0" y="40.0" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#000000">2. Read from the middle parallel</text>
-<text x="660.0" y="64.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">the same rounding over a wide radius hardly tilts it</text>
-<text x="660.0" y="100.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#000000">From the side</text>
-<circle cx="845.0" cy="290.0" r="150.0" fill="#f0f0f0" stroke="#999999" stroke-width="1"/>
-<line x1="695.0" y1="290.0" x2="995.0" y2="290.0" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 5"/>
-<path d="M 887.1 146.0 A 150.0 150.0 0 0 1 989.9 328.8" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round"/>
-<path d="M 700.1 328.8 A 150.0 150.0 0 0 1 802.9 146.0" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round"/>
-<rect x="710.1" y="208.4" width="10" height="13.2" fill="#dce9f5" stroke="#1f6fb2" stroke-width="0.8"/>
-<rect x="969.9" y="208.4" width="10" height="13.2" fill="#dce9f5" stroke="#1f6fb2" stroke-width="0.8"/>
-<line x1="845.0" y1="454.0" x2="845.0" y2="106.0" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 5"/>
-<line x1="715.1" y1="208.4" x2="974.9" y2="221.6" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
-<line x1="845.0" y1="290.0" x2="853.9" y2="114.0" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
-<polygon points="854.3,106.0 858.3,117.2 849.3,116.8" fill="#000000"/>
-<circle cx="845.0" cy="290.0" r="3.5" fill="#555555" stroke="#555555" stroke-width="1"/>
-<text x="835.0" y="308.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#555555">O</text>
-<line x1="1024.0" y1="119.0" x2="857.6" y2="120.0" stroke="#999999" stroke-width="0.8" stroke-linecap="round"/>
-<text x="1030.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000000">the axis as read</text>
-<text x="1030.0" y="141.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">on the sphere's own axis,</text>
-<text x="1030.0" y="158.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">to rounding</text>
-<line x1="1024.0" y1="185.0" x2="980.9" y2="217.0" stroke="#999999" stroke-width="0.8" stroke-linecap="round"/>
-<text x="1030.0" y="190.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000000">the middle parallel, fitted</text>
-<text x="1030.0" y="207.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">its points carry the</text>
-<text x="1030.0" y="224.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">same eps L</text>
-<line x1="1024.0" y1="290.0" x2="999.0" y2="290.0" stroke="#999999" stroke-width="0.8" stroke-linecap="round"/>
-<text x="1030.0" y="295.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000000">equator</text>
-<line x1="1024.0" y1="380.0" x2="993.9" y2="325.8" stroke="#999999" stroke-width="0.8" stroke-linecap="round"/>
-<text x="1030.0" y="385.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000000">the patch</text>
-<text x="660.0" y="500.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#000000">Along the axis</text>
-<circle cx="845.0" cy="680.0" r="150.0" fill="#f0f0f0" stroke="#999999" stroke-width="1.5" stroke-dasharray="6 5"/>
-<circle cx="845.0" cy="680.0" r="129.9" fill="none" stroke="#1f6fb2" stroke-width="3"/>
-<line x1="845.0" y1="680.0" x2="845.0" y2="830.0" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 5"/>
-<line x1="848.8" y1="680.0" x2="845.0" y2="809.9" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
-<line x1="845.0" y1="680.0" x2="840.6" y2="829.9" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
-<path d="M 845.0 830.0 A 150.0 150.0 0 0 1 840.6 829.9" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
-<circle cx="845.0" cy="680.0" r="3.5" fill="#555555" stroke="#555555" stroke-width="1"/>
-<text x="835.0" y="672.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#555555">O</text>
-<circle cx="848.8" cy="680.0" r="3.5" fill="#000000" stroke="#000000" stroke-width="1"/>
-<circle cx="845.0" cy="809.9" r="3.5" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="1"/>
-<circle cx="845.0" cy="830.0" r="3.5" fill="#555555" stroke="#555555" stroke-width="1"/>
-<circle cx="840.6" cy="829.9" r="3.5" fill="#000000" stroke="#000000" stroke-width="1"/>
-<line x1="1024.0" y1="595.0" x2="853.8" y2="678.0" stroke="#999999" stroke-width="0.8" stroke-linecap="round"/>
-<text x="1030.0" y="600.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000000">its centre as read</text>
-<text x="1030.0" y="617.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">where it belongs,</text>
-<text x="1030.0" y="634.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">to rounding</text>
-<line x1="1024.0" y1="710.0" x2="850.0" y2="809.9" stroke="#999999" stroke-width="0.8" stroke-linecap="round"/>
-<text x="1030.0" y="715.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000000">P, a point of the parallel</text>
-<line x1="1024.0" y1="785.0" x2="850.0" y2="831.0" stroke="#999999" stroke-width="0.8" stroke-linecap="round"/>
-<text x="1030.0" y="790.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000000">the point at the equator</text>
-<text x="1030.0" y="807.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#555555">stays, to rounding</text>
-<line x1="630.0" y1="20.0" x2="630.0" y2="850.0" stroke="#999999" stroke-width="1" stroke-linecap="round"/>
-<line x1="30.0" y1="880.0" x2="70.0" y2="880.0" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round"/>
-<text x="78.0" y="884.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">the sphere's own patch and parallel</text>
-<line x1="310.0" y1="880.0" x2="350.0" y2="880.0" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
-<text x="358.0" y="884.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">as read</text>
-<line x1="430.0" y1="880.0" x2="470.0" y2="880.0" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 5"/>
-<text x="478.0" y="884.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">true axis, equator, P's true longitude</text>
-<rect x="720" y="873.4" width="10" height="13.2" fill="#dce9f5" stroke="#1f6fb2" stroke-width="0.8"/>
-<text x="738.0" y="884.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#000000">rounding of the points, eps L: exaggerated, the same length in both panels</text>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1260" height="900" viewBox="0 0 1260 900">
+  <title>narrow-parallel</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect id="background" x="0" y="0" width="1260" height="900" fill="#ffffff"/>
+    <text transform="matrix(1 0 0 1 30 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">1. Read from the first parallel</tspan></text>
+    <text transform="matrix(1 0 0 1 30 64)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">a hair off the pole, radius r: the rounding tilts it, and the axis with it</tspan></text>
+    <text transform="matrix(1 0 0 1 30 100)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#000000"><tspan x="0" y="0">From the side</tspan></text>
+    <circle id="sphere" cx="215" cy="290" r="150" fill="#f0f0f0" stroke="#999999" stroke-linejoin="round"/>
+    <line id="equator" x1="65" y1="290" x2="365" y2="290" fill="none" stroke="#999999" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <path id="patch__right" data-name="patch, right" d="M257.1 146.029 C294.718 157.029 326.536 182.316 345.746 216.479 C364.957 250.641 370.033 290.965 359.889 328.823" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="patch__left" data-name="patch, left" d="M70.111 328.823 C59.967 290.965 65.043 250.641 84.254 216.479 C103.464 182.316 135.282 157.029 172.9 146.029" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect id="rounding" x="167.9" y="139.429" width="10" height="13.2" fill="#dce9f5" stroke="#1f6fb2" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect id="rounding-2" data-name="rounding" x="252.1" y="139.429" width="10" height="13.2" fill="#dce9f5" stroke="#1f6fb2" stroke-width="0.8" stroke-linejoin="round"/>
+    <line id="true_axis" data-name="true axis" x1="215" y1="454" x2="215" y2="106" fill="none" stroke="#999999" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <line id="parallel_as_fitted" data-name="parallel as fitted" x1="172.9" y1="139.429" x2="257.1" y2="152.629" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="axis_as_read" data-name="axis as read">
+      <g>
+        <path d="M214.012 289.845 L242.238 109.797 C242.324 109.251 242.835 108.878 243.381 108.964 C243.927 109.049 244.3 109.561 244.214 110.107 L215.988 290.155 C215.902 290.7 215.391 291.073 214.845 290.988 C214.3 290.902 213.927 290.391 214.012 289.845" fill="#000000"/>
+        <path d="M243.846 106 L246.558 114.523 L238.655 113.284 Z" fill="#000000"/>
+      </g>
+    </g>
+    <circle cx="215" cy="290" r="4" fill="#555555"/>
+    <text transform="matrix(1 0 0 1 194 308)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#555555"><tspan x="0" y="0">O</tspan></text>
+    <line id="leader" x1="394" y1="119" x2="247.651" y2="120" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 400 124)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the axis as read</tspan></text>
+    <text transform="matrix(1 0 0 1 400 141)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">the fitted normal, turned</tspan></text>
+    <text transform="matrix(1 0 0 1 400 158)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">by eps L / r</tspan></text>
+    <line id="leader-2" data-name="leader" x1="394" y1="185" x2="263.1" y2="148.029" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 400 190)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the first parallel, fitted</tspan></text>
+    <text transform="matrix(1 0 0 1 400 207)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">its points carry eps L</tspan></text>
+    <line id="leader-3" data-name="leader" x1="394" y1="290" x2="369" y2="290" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 400 295)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">equator</tspan></text>
+    <line id="leader-4" data-name="leader" x1="394" y1="380" x2="363.889" y2="325.823" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 400 385)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the patch</tspan></text>
+    <text transform="matrix(1 0 0 1 30 500)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#000000"><tspan x="0" y="0">Along the axis</tspan></text>
+    <path id="equator-2" data-name="equator" d="M65 680 C65 597.157 132.157 530 215 530 C297.843 530 365 597.157 365 680 C365 762.843 297.843 830 215 830 C132.157 830 65 762.843 65 680 Z" fill="#f0f0f0" stroke="#999999" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <circle id="parallel" cx="215" cy="680" r="42.1" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linejoin="round"/>
+    <line id="P_s_true_longitude" data-name="P&apos;s true longitude" x1="215" y1="680" x2="215" y2="830" fill="none" stroke="#999999" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <line id="P_s_longitude_as_read" data-name="P&apos;s longitude as read" x1="237.57" y1="680" x2="215" y2="722.1" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="the_same_longitude_from_O" data-name="the same longitude from O" x1="215" y1="680" x2="144.126" y2="812.2" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="shift_at_the_equator" data-name="shift at the equator" d="M215 830 C190.269 830 165.922 823.885 144.126 812.2" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="215" cy="680" r="4" fill="#555555"/>
+    <text transform="matrix(1 0 0 1 194 672)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#555555"><tspan x="0" y="0">O</tspan></text>
+    <circle id="centre_as_read" data-name="centre as read" cx="237.57" cy="680" r="4" fill="#000000"/>
+    <circle id="P" cx="215" cy="722.1" r="4" fill="#1f6fb2"/>
+    <circle cx="215" cy="830" r="4" fill="#555555"/>
+    <circle cx="144.126" cy="812.2" r="4" fill="#000000"/>
+    <line id="leader-5" data-name="leader" x1="394" y1="595" x2="242.57" y2="678" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 400 600)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">its centre as read</tspan></text>
+    <text transform="matrix(1 0 0 1 400 617)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">off by eps L R / r, so P&apos;s</tspan></text>
+    <text transform="matrix(1 0 0 1 400 634)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">longitude is off by</tspan></text>
+    <text transform="matrix(1 0 0 1 400 651)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">eps L R / r²</tspan></text>
+    <line id="leader-6" data-name="leader" x1="394" y1="710" x2="220" y2="722.1" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 400 715)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">P, a point of the parallel</tspan></text>
+    <line id="leader-7" data-name="leader" x1="394" y1="785" x2="220" y2="831" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 400 790)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the point at the equator</tspan></text>
+    <text transform="matrix(1 0 0 1 400 807)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">same longitude, laid off from O:</tspan></text>
+    <text transform="matrix(1 0 0 1 400 824)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">moves by eps L (R / r)²</tspan></text>
+    <text transform="matrix(1 0 0 1 660 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">2. Read from the middle parallel</tspan></text>
+    <text transform="matrix(1 0 0 1 660 64)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">the same rounding over a wide radius hardly tilts it</tspan></text>
+    <text transform="matrix(1 0 0 1 660 100)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#000000"><tspan x="0" y="0">From the side</tspan></text>
+    <circle id="sphere-2" data-name="sphere" cx="845" cy="290" r="150" fill="#f0f0f0" stroke="#999999" stroke-linejoin="round"/>
+    <line id="equator-3" data-name="equator" x1="695" y1="290" x2="995" y2="290" fill="none" stroke="#999999" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <path id="patch__right-2" data-name="patch, right" d="M887.1 146.029 C924.718 157.029 956.536 182.316 975.746 216.479 C994.957 250.641 1000.033 290.965 989.889 328.823" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="patch__left-2" data-name="patch, left" d="M700.111 328.823 C689.967 290.965 695.043 250.641 714.254 216.479 C733.464 182.316 765.282 157.029 802.9 146.029" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect id="rounding-3" data-name="rounding" x="710.096" y="208.4" width="10" height="13.2" fill="#dce9f5" stroke="#1f6fb2" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect id="rounding-4" data-name="rounding" x="969.904" y="208.4" width="10" height="13.2" fill="#dce9f5" stroke="#1f6fb2" stroke-width="0.8" stroke-linejoin="round"/>
+    <line id="true_axis-2" data-name="true axis" x1="845" y1="454" x2="845" y2="106" fill="none" stroke="#999999" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <line id="parallel_as_fitted-2" data-name="parallel as fitted" x1="715.096" y1="208.4" x2="974.904" y2="221.6" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="axis_as_read-2" data-name="axis as read">
+      <g>
+        <path d="M844.001 289.949 L853.147 109.944 C853.175 109.393 853.645 108.968 854.196 108.996 C854.748 109.024 855.172 109.494 855.144 110.046 L845.999 290.051 C845.971 290.602 845.501 291.027 844.949 290.999 C844.398 290.971 843.973 290.501 844.001 289.949" fill="#000000"/>
+        <path d="M854.348 106 L857.937 114.193 L849.948 113.787 Z" fill="#000000"/>
+      </g>
+    </g>
+    <circle cx="845" cy="290" r="4" fill="#555555"/>
+    <text transform="matrix(1 0 0 1 824 308)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#555555"><tspan x="0" y="0">O</tspan></text>
+    <line id="leader-8" data-name="leader" x1="1024" y1="119" x2="859.637" y2="120" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1030 124)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the axis as read</tspan></text>
+    <text transform="matrix(1 0 0 1 1030 141)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">on the sphere&apos;s own axis,</tspan></text>
+    <text transform="matrix(1 0 0 1 1030 158)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">to rounding</tspan></text>
+    <line id="leader-9" data-name="leader" x1="1024" y1="185" x2="980.904" y2="217" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1030 190)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the middle parallel, fitted</tspan></text>
+    <text transform="matrix(1 0 0 1 1030 207)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">its points carry the</tspan></text>
+    <text transform="matrix(1 0 0 1 1030 224)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">same eps L</tspan></text>
+    <line id="leader-10" data-name="leader" x1="1024" y1="290" x2="999" y2="290" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1030 295)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">equator</tspan></text>
+    <line id="leader-11" data-name="leader" x1="1024" y1="380" x2="993.889" y2="325.823" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1030 385)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the patch</tspan></text>
+    <text transform="matrix(1 0 0 1 660 500)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#000000"><tspan x="0" y="0">Along the axis</tspan></text>
+    <path id="equator-4" data-name="equator" d="M695 680 C695 597.157 762.157 530 845 530 C927.843 530 995 597.157 995 680 C995 762.843 927.843 830 845 830 C762.157 830 695 762.843 695 680 Z" fill="#f0f0f0" stroke="#999999" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <circle id="parallel-2" data-name="parallel" cx="845" cy="680" r="129.904" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linejoin="round"/>
+    <line id="P_s_true_longitude-2" data-name="P&apos;s true longitude" x1="845" y1="680" x2="845" y2="830" fill="none" stroke="#999999" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <line id="P_s_longitude_as_read-2" data-name="P&apos;s longitude as read" x1="848.811" y1="680" x2="845" y2="809.904" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="the_same_longitude_from_O-2" data-name="the same longitude from O" x1="845" y1="680" x2="840.602" y2="829.936" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="shift_at_the_equator-2" data-name="shift at the equator" d="M845 830 C843.534 830 842.068 829.979 840.602 829.936" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="845" cy="680" r="4" fill="#555555"/>
+    <text transform="matrix(1 0 0 1 824 672)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#555555"><tspan x="0" y="0">O</tspan></text>
+    <circle id="centre_as_read-2" data-name="centre as read" cx="848.811" cy="680" r="4" fill="#000000"/>
+    <circle id="P-2" data-name="P" cx="845" cy="809.904" r="4" fill="#1f6fb2"/>
+    <circle cx="845" cy="830" r="4" fill="#555555"/>
+    <circle cx="840.602" cy="829.936" r="4" fill="#000000"/>
+    <line id="leader-12" data-name="leader" x1="1024" y1="595" x2="853.811" y2="678" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1030 600)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">its centre as read</tspan></text>
+    <text transform="matrix(1 0 0 1 1030 617)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">where it belongs,</tspan></text>
+    <text transform="matrix(1 0 0 1 1030 634)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">to rounding</tspan></text>
+    <line id="leader-13" data-name="leader" x1="1024" y1="710" x2="850" y2="809.904" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1030 715)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">P, a point of the parallel</tspan></text>
+    <line id="leader-14" data-name="leader" x1="1024" y1="785" x2="850" y2="831" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1030 790)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the point at the equator</tspan></text>
+    <text transform="matrix(1 0 0 1 1030 807)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">stays, to rounding</tspan></text>
+    <line id="divider" x1="630" y1="20" x2="630" y2="850" fill="none" stroke="#999999" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="legend" x1="30" y1="880" x2="70" y2="880" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 78 884)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">the sphere&apos;s own patch and parallel</tspan></text>
+    <line id="legend-2" data-name="legend" x1="310" y1="880" x2="350" y2="880" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 358 884)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">as read</tspan></text>
+    <line id="legend-3" data-name="legend" x1="430" y1="880" x2="470" y2="880" fill="none" stroke="#999999" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <text transform="matrix(1 0 0 1 478 884)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">true axis, equator, P&apos;s true longitude</tspan></text>
+    <rect id="legend-4" data-name="legend" x="720" y="873.4" width="10" height="13.2" fill="#dce9f5" stroke="#1f6fb2" stroke-width="0.8" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 738 884)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">rounding of the points, eps L: exaggerated, the same length in both panels</tspan></text>
+  </g>
 </svg>
