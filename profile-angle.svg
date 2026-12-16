@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1260" height="540" viewBox="0 0 1260 540">
+  <title>profile-angle</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect id="background" x="0" y="0" width="1260" height="540" fill="#ffffff"/>
+    <text transform="matrix(1 0 0 1 30 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">1. Angles measured from the X axis</tspan></text>
+    <text transform="matrix(1 0 0 1 30 64)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">the converter&apos;s circle and the surface count u from different places</tspan></text>
+    <path id="circle_of_the_profile_s_start" data-name="circle of the profile&apos;s start" d="M70.2 290 C70.2 218.314 128.314 160.2 200 160.2 C271.686 160.2 329.8 218.314 329.8 290 C329.8 361.686 271.686 419.8 200 419.8 C128.314 419.8 70.2 361.686 70.2 290 Z" fill="#f0f0f0" stroke="#999999" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <g id="X_axis" data-name="X axis">
+      <g>
+        <path d="M200 289.25 L362.8 289.25 C363.214 289.25 363.55 289.586 363.55 290 C363.55 290.414 363.214 290.75 362.8 290.75 L200 290.75 C199.586 290.75 199.25 290.414 199.25 290 C199.25 289.586 199.586 289.25 200 289.25" fill="#999999"/>
+        <path d="M365.8 290 L359.8 293 L359.8 287 Z" fill="#999999"/>
+      </g>
+    </g>
+    <line id="direction_of_the_profile_s_start" data-name="direction of the profile&apos;s start" x1="200" y1="290" x2="272" y2="398" fill="none" stroke="#999999" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <line id="own_point_s_direction" data-name="own point&apos;s direction" x1="200" y1="290" x2="322.955" y2="248.406" fill="none" stroke="#1f6fb2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="converted_point_s_direction" data-name="converted point&apos;s direction" x1="200" y1="290" x2="233.595" y2="164.623" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="u_from_the_X_axis" data-name="u from the X axis" d="M240 290 C240 281.195 237.095 272.635 231.734 265.65 C226.374 258.664 218.858 253.642 210.353 251.363" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 233.483 253.555)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#000000"><tspan x="0" y="0">u</tspan></text>
+    <path id="u_from_the_profile" data-name="u from the profile" d="M236.61 344.915 C248.699 336.856 257.791 325.033 262.475 311.28 C267.16 297.527 267.175 282.613 262.52 268.85" fill="none" stroke="#1f6fb2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 242.613 318.048)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1f6fb2"><tspan x="0" y="0">u</tspan></text>
+    <path id="profile" d="M272 398 C272 326 290 254 272 182" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle id="axis" cx="200" cy="290" r="4" fill="#555555"/>
+    <text transform="matrix(1 0 0 1 156 295)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#555555"><tspan x="0" y="0">axis</tspan></text>
+    <circle id="the_profile_at_parameter_0" data-name="the profile at parameter 0" cx="278.75" cy="290" r="4" fill="#555555"/>
+    <circle id="the_profile_s_start" data-name="the profile&apos;s start" cx="272" cy="398" r="4" fill="#1f6fb2"/>
+    <circle id="the_NURB_s_point" data-name="the NURB&apos;s point" cx="233.595" cy="164.623" r="4" fill="#000000"/>
+    <circle id="the_surface_s_own_point" data-name="the surface&apos;s own point" cx="322.955" cy="248.406" r="4" fill="#1f6fb2"/>
+    <line id="leader" x1="389" y1="145" x2="241.595" y2="162.623" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 395 150)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the NURB at the converted u</tspan></text>
+    <text transform="matrix(1 0 0 1 395 167)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">off by the angle between the two</tspan></text>
+    <line id="leader-2" data-name="leader" x1="389" y1="217" x2="328.955" y2="247.406" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 395 222)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the surface&apos;s own point at u</tspan></text>
+    <text transform="matrix(1 0 0 1 395 239)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">the profile turned by u</tspan></text>
+    <line id="leader-3" data-name="leader" x1="389" y1="290" x2="369.8" y2="290" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 395 295)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the X axis</tspan></text>
+    <text transform="matrix(1 0 0 1 395 312)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">through the profile at parameter 0</tspan></text>
+    <line id="leader-4" data-name="leader" x1="389" y1="353" x2="278.039" y2="350.48" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 395 358)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the profile</tspan></text>
+    <line id="leader-5" data-name="leader" x1="389" y1="407" x2="277" y2="399" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 395 412)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">its start: u = 0</tspan></text>
+    <text transform="matrix(1 0 0 1 395 429)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">S(0, v) is the profile itself</tspan></text>
+    <text transform="matrix(1 0 0 1 660 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">2. Angles measured from the profile</tspan></text>
+    <text transform="matrix(1 0 0 1 660 64)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">both count u from the profile</tspan></text>
+    <path id="circle_of_the_profile_s_start-2" data-name="circle of the profile&apos;s start" d="M700.2 290 C700.2 218.314 758.314 160.2 830 160.2 C901.686 160.2 959.8 218.314 959.8 290 C959.8 361.686 901.686 419.8 830 419.8 C758.314 419.8 700.2 361.686 700.2 290 Z" fill="#f0f0f0" stroke="#999999" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <g id="X_axis-2" data-name="X axis">
+      <g>
+        <path d="M830 289.25 L992.8 289.25 C993.214 289.25 993.55 289.586 993.55 290 C993.55 290.414 993.214 290.75 992.8 290.75 L830 290.75 C829.586 290.75 829.25 290.414 829.25 290 C829.25 289.586 829.586 289.25 830 289.25" fill="#999999"/>
+        <path d="M995.8 290 L989.8 293 L989.8 287 Z" fill="#999999"/>
+      </g>
+    </g>
+    <line id="direction_of_the_profile_s_start-2" data-name="direction of the profile&apos;s start" x1="830" y1="290" x2="902" y2="398" fill="none" stroke="#999999" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <line id="own_point_s_direction-2" data-name="own point&apos;s direction" x1="830" y1="290" x2="952.955" y2="248.406" fill="none" stroke="#1f6fb2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="u_from_the_profile-2" data-name="u from the profile" d="M866.61 344.915 C878.699 336.856 887.791 325.033 892.475 311.28 C897.16 297.527 897.175 282.613 892.52 268.85" fill="none" stroke="#1f6fb2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 872.613 318.048)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1f6fb2"><tspan x="0" y="0">u</tspan></text>
+    <path id="profile-2" data-name="profile" d="M902 398 C902 326 920 254 902 182" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle id="axis-2" data-name="axis" cx="830" cy="290" r="4" fill="#555555"/>
+    <text transform="matrix(1 0 0 1 786 295)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#555555"><tspan x="0" y="0">axis</tspan></text>
+    <circle id="the_profile_at_parameter_0-2" data-name="the profile at parameter 0" cx="908.75" cy="290" r="4" fill="#555555"/>
+    <circle id="the_profile_s_start-2" data-name="the profile&apos;s start" cx="902" cy="398" r="4" fill="#1f6fb2"/>
+    <circle id="the_NURB_s_point-2" data-name="the NURB&apos;s point" cx="952.955" cy="248.406" r="7" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+    <circle id="the_surface_s_own_point-2" data-name="the surface&apos;s own point" cx="952.955" cy="248.406" r="4" fill="#1f6fb2"/>
+    <line id="leader-6" data-name="leader" x1="1019" y1="145" x2="960.955" y2="246.406" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1025 150)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the NURB at the converted u</tspan></text>
+    <text transform="matrix(1 0 0 1 1025 167)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">and the surface&apos;s own point: one point</tspan></text>
+    <line id="leader-7" data-name="leader" x1="1019" y1="290" x2="999.8" y2="290" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1025 295)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the X axis</tspan></text>
+    <text transform="matrix(1 0 0 1 1025 312)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">through the profile at parameter 0</tspan></text>
+    <line id="leader-8" data-name="leader" x1="1019" y1="353" x2="908.039" y2="350.48" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1025 358)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the profile</tspan></text>
+    <line id="leader-9" data-name="leader" x1="1019" y1="407" x2="907" y2="399" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1025 412)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">its start: u = 0</tspan></text>
+    <text transform="matrix(1 0 0 1 1025 429)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">S(0, v) is the profile itself</tspan></text>
+    <line id="divider" x1="630" y1="20" x2="630" y2="480" fill="none" stroke="#999999" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="legend" x1="30" y1="512" x2="70" y2="512" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 78 516)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">the profile and the surface&apos;s own count</tspan></text>
+    <line id="legend-2" data-name="legend" x1="340" y1="512" x2="380" y2="512" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 388 516)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">the converter&apos;s count</tspan></text>
+    <line id="legend-3" data-name="legend" x1="560" y1="512" x2="600" y2="512" fill="none" stroke="#999999" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <text transform="matrix(1 0 0 1 608 516)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">the circle the converter is set up on, and the profile&apos;s start on it</tspan></text>
+  </g>
+</svg>
