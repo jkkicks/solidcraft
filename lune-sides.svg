@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1180" height="520" viewBox="0 0 1180 520">
+  <title>lune-sides</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect id="background" x="0" y="0" width="1180" height="520" fill="#ffffff"/>
+    <text transform="matrix(1 0 0 1 30 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">1. Along the axis, from above</tspan></text>
+    <text transform="matrix(1 0 0 1 30 64)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">the spline turned 4.7 rad (269°); the rest of the turn is open</tspan></text>
+    <path id="the_face" data-name="the face" d="M220 275 L355 275 C355 239.292 340.853 205.039 315.656 179.738 C290.459 154.437 256.265 140.149 220.558 140.001 C184.85 139.854 150.539 153.859 125.134 178.951 C99.729 204.043 85.3 238.179 85.005 273.885 C84.71 309.591 98.573 343.96 123.56 369.469 C148.547 394.977 182.623 409.547 218.328 409.99 Z" fill="#dce9f5"/>
+    <path id="the_face_s_widest_parallel" data-name="the face&apos;s widest parallel" d="M355 275 C355 239.292 340.853 205.039 315.656 179.738 C290.459 154.437 256.265 140.149 220.558 140.001 C184.85 139.854 150.539 153.859 125.134 178.951 C99.729 204.043 85.3 238.179 85.005 273.885 C84.71 309.591 98.573 343.96 123.56 369.469 C148.547 394.977 182.623 409.547 218.328 409.99" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="the_open_part" data-name="the open part" d="M355 275 C355 298.887 348.662 322.345 336.634 342.982 C324.605 363.619 307.316 380.695 286.532 392.467 C265.748 404.239 242.212 410.286 218.328 409.99" fill="none" stroke="#999999" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="start_of_the_turn" data-name="start of the turn" x1="220" y1="275" x2="355" y2="275" fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="end_of_the_turn" data-name="end of the turn" x1="220" y1="275" x2="218.328" y2="409.99" fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle id="axis_and_both_poles" data-name="axis and both poles" cx="220" cy="275" r="4" fill="#555555"/>
+    <path id="_269_degrees" data-name="269 degrees" d="M266 275 C266 262.833 261.18 251.161 252.594 242.54 C244.008 233.919 232.357 229.051 220.19 229 C208.023 228.95 196.332 233.722 187.675 242.272 C179.019 250.822 174.102 262.453 174.002 274.62 C173.901 286.787 178.625 298.498 187.139 307.189 C195.653 315.881 207.264 320.846 219.43 320.996" fill="none" stroke="#1f6fb2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 154 225)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1f6fb2"><tspan x="0" y="0">269°</tspan></text>
+    <path id="_91_degrees" data-name="91 degrees" d="M266 275 C266 283.139 263.84 291.133 259.742 298.164 C255.643 305.196 249.752 311.015 242.67 315.026 C235.588 319.037 227.569 321.097 219.43 320.996" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 260 327)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#000000"><tspan x="0" y="0">91°</tspan></text>
+    <line id="leader" x1="379" y1="165" x2="325.42" y2="198.773" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 385 170)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the face</tspan></text>
+    <line id="leader-2" data-name="leader" x1="379" y1="265" x2="358" y2="275" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 385 270)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">u = 0</tspan></text>
+    <line id="leader-3" data-name="leader" x1="379" y1="340" x2="309.136" y2="335.981" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 385 345)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">what is read back</tspan></text>
+    <line id="leader-4" data-name="leader" x1="324" y1="430" x2="221.328" y2="405.99" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 330 435)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">u = 269°</tspan></text>
+    <line id="divider" x1="540" y1="20" x2="540" y2="490" fill="none" stroke="#999999" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 570 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">2. In the surface&apos;s parameters</tspan></text>
+    <text transform="matrix(1 0 0 1 570 64)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">the file&apos;s loop has two edges; both poles are lines here, with no edge on them</tspan></text>
+    <rect id="the_face-2" data-name="the face" x="620" y="130" width="299.211" height="270" fill="#dce9f5"/>
+    <line id="upper_pole" data-name="upper pole" x1="620" y1="130" x2="1020" y2="130" fill="none" stroke="#999999" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <line id="lower_pole" data-name="lower pole" x1="620" y1="400" x2="1020" y2="400" fill="none" stroke="#999999" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <line id="edge_down" data-name="edge down" x1="620" y1="130" x2="620" y2="400" fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="its_direction" data-name="its direction">
+      <g>
+        <path d="M621.25 245 L621.25 280 C621.25 280.69 620.69 281.25 620 281.25 C619.31 281.25 618.75 280.69 618.75 280 L618.75 245 C618.75 244.31 619.31 243.75 620 243.75 C620.69 243.75 621.25 244.31 621.25 245" fill="#000000"/>
+        <path d="M620 285 L615 275 L625 275 Z" fill="#000000"/>
+      </g>
+    </g>
+    <line id="edge_up" data-name="edge up" x1="919.211" y1="400" x2="919.211" y2="130" fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="its_direction-2" data-name="its direction">
+      <g>
+        <path d="M917.961 285 L917.961 250 C917.961 249.31 918.521 248.75 919.211 248.75 C919.902 248.75 920.461 249.31 920.461 250 L920.461 285 C920.461 285.69 919.902 286.25 919.211 286.25 C918.521 286.25 917.961 285.69 917.961 285" fill="#000000"/>
+        <path d="M919.211 245 L924.211 255 L914.211 255 Z" fill="#000000"/>
+      </g>
+    </g>
+    <line id="the_first_edge_again" data-name="the first edge again" x1="1020" y1="130" x2="1020" y2="400" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <g id="by_the_loop_s_side" data-name="by the loop&apos;s side">
+      <g>
+        <path d="M913.211 117.25 L631 117.25 C630.31 117.25 629.75 116.69 629.75 116 C629.75 115.31 630.31 114.75 631 114.75 L913.211 114.75 C913.902 114.75 914.461 115.31 914.461 116 C914.461 116.69 913.902 117.25 913.211 117.25" fill="#1f6fb2"/>
+        <path d="M626 116 L636 111 L636 121 Z" fill="#1f6fb2"/>
+      </g>
+    </g>
+    <g id="the_nearest_way" data-name="the nearest way">
+      <g>
+        <path d="M925.211 115 L1010 115 C1010.552 115 1011 115.448 1011 116 C1011 116.552 1010.552 117 1010 117 L925.211 117 C924.659 117 924.211 116.552 924.211 116 C924.211 115.448 924.659 115 925.211 115" fill="#000000"/>
+        <path d="M1014 116 L1006 120 L1006 112 Z" fill="#000000"/>
+      </g>
+    </g>
+    <text transform="matrix(1 0 0 1 693.211 106)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#1f6fb2"><tspan x="0" y="0">the face on its left: 269°</tspan></text>
+    <text transform="matrix(1 0 0 1 925.211 106)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#000000"><tspan x="0" y="0">nearest: 91°</tspan></text>
+    <text transform="matrix(1 0 0 1 718.676 261)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1f6fb2"><tspan x="0" y="0">the face</tspan></text>
+    <text transform="matrix(1 0 0 1 693.211 281)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">n × t points this way</tspan></text>
+    <text transform="matrix(1 0 0 1 929.211 261)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">what is</tspan></text>
+    <text transform="matrix(1 0 0 1 929.211 279)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">read back</tspan></text>
+    <text transform="matrix(1 0 0 1 1032 135)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">upper pole</tspan></text>
+    <text transform="matrix(1 0 0 1 1032 405)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">lower pole</tspan></text>
+    <text transform="matrix(1 0 0 1 608 424)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">u = 0</tspan></text>
+    <text transform="matrix(1 0 0 1 897.211 424)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">u = 269°</tspan></text>
+    <text transform="matrix(1 0 0 1 1008 424)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">360°</tspan></text>
+    <text transform="matrix(1 0 0 1 570 468)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">Past a pole the loop goes on at another angle. The two ways differ by one whole turn.</tspan></text>
+    <text transform="matrix(1 0 0 1 570 486)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">The loop&apos;s direction decides between them; the reader takes the nearest.</tspan></text>
+  </g>
+</svg>
