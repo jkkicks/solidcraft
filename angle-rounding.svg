@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1180" height="560" viewBox="0 0 1180 560">
+  <title>angle-rounding</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect id="background" x="0" y="0" width="1180" height="560" fill="#ffffff"/>
+    <text transform="matrix(1 0 0 1 30 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">1. The angle is read back from a point</tspan></text>
+    <text transform="matrix(1 0 0 1 30 64)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">its coordinates are rounded to a grid whose spacing grows with the distance</tspan></text>
+    <line id="grid" x1="60" y1="110" x2="60" y2="484" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-2" data-name="grid" x1="60" y1="110" x2="434" y2="110" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-3" data-name="grid" x1="94" y1="110" x2="94" y2="484" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-4" data-name="grid" x1="60" y1="144" x2="434" y2="144" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-5" data-name="grid" x1="128" y1="110" x2="128" y2="484" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-6" data-name="grid" x1="60" y1="178" x2="434" y2="178" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-7" data-name="grid" x1="162" y1="110" x2="162" y2="484" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-8" data-name="grid" x1="60" y1="212" x2="434" y2="212" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-9" data-name="grid" x1="196" y1="110" x2="196" y2="484" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-10" data-name="grid" x1="60" y1="246" x2="434" y2="246" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-11" data-name="grid" x1="230" y1="110" x2="230" y2="484" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-12" data-name="grid" x1="60" y1="280" x2="434" y2="280" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-13" data-name="grid" x1="264" y1="110" x2="264" y2="484" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-14" data-name="grid" x1="60" y1="314" x2="434" y2="314" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-15" data-name="grid" x1="298" y1="110" x2="298" y2="484" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-16" data-name="grid" x1="60" y1="348" x2="434" y2="348" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-17" data-name="grid" x1="332" y1="110" x2="332" y2="484" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-18" data-name="grid" x1="60" y1="382" x2="434" y2="382" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-19" data-name="grid" x1="366" y1="110" x2="366" y2="484" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-20" data-name="grid" x1="60" y1="416" x2="434" y2="416" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-21" data-name="grid" x1="400" y1="110" x2="400" y2="484" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-22" data-name="grid" x1="60" y1="450" x2="434" y2="450" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-23" data-name="grid" x1="434" y1="110" x2="434" y2="484" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="grid-24" data-name="grid" x1="60" y1="484" x2="434" y2="484" fill="none" stroke="#999999" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="the_round" data-name="the round" d="M372.8 450 C372.8 376.058 343.427 305.144 291.141 252.859 C238.856 200.573 167.942 171.2 94 171.2" fill="none" stroke="#1f6fb2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="angle_asked" data-name="angle asked" x1="94" y1="450" x2="313.697" y2="278.354" fill="none" stroke="#1f6fb2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="angle_read_back" data-name="angle read back" x1="94" y1="450" x2="298" y2="280" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <circle id="exact_point" data-name="exact point" cx="313.697" cy="278.354" r="4" fill="#1f6fb2"/>
+    <circle id="rounded_point" data-name="rounded point" cx="298" cy="280" r="4" fill="#000000"/>
+    <circle id="centre" cx="94" cy="450" r="4" fill="#555555"/>
+    <text transform="matrix(1 0 0 1 194 432)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">radius r</tspan></text>
+    <line id="leader" x1="464" y1="185" x2="317.697" y2="276.354" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 470 190)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the point</tspan></text>
+    <text transform="matrix(1 0 0 1 470 207)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">of the angle</tspan></text>
+    <line id="leader-2" data-name="leader" x1="464" y1="325" x2="302" y2="282" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 470 330)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">as the coordinates</tspan></text>
+    <text transform="matrix(1 0 0 1 470 347)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">can hold it</tspan></text>
+    <text transform="matrix(1 0 0 1 60 520)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#000000"><tspan x="0" y="0">error of the angle  ≈  grid spacing / r</tspan></text>
+    <line id="divider" x1="630" y1="20" x2="630" y2="540" fill="none" stroke="#999999" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 650 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">2. Worst difference of a quarter arc&apos;s angle, in degrees</tspan></text>
+    <text transform="matrix(1 0 0 1 650 64)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">each dot: the worst of 200 arcs; both scales are logarithmic</tspan></text>
+    <line id="axis_grid" data-name="axis grid" x1="700" y1="110" x2="700" y2="470" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 690 488)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">1</tspan></text>
+    <line id="axis_grid-2" data-name="axis grid" x1="761.429" y1="110" x2="761.429" y2="470" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 751.429 488)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">10</tspan></text>
+    <line id="axis_grid-3" data-name="axis grid" x1="822.857" y1="110" x2="822.857" y2="470" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 812.857 488)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">100</tspan></text>
+    <line id="axis_grid-4" data-name="axis grid" x1="884.286" y1="110" x2="884.286" y2="470" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 874.286 488)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">10³</tspan></text>
+    <line id="axis_grid-5" data-name="axis grid" x1="945.714" y1="110" x2="945.714" y2="470" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 935.714 488)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">10⁴</tspan></text>
+    <line id="axis_grid-6" data-name="axis grid" x1="1007.143" y1="110" x2="1007.143" y2="470" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 997.143 488)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">10⁵</tspan></text>
+    <line id="axis_grid-7" data-name="axis grid" x1="1068.571" y1="110" x2="1068.571" y2="470" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1058.571 488)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">10⁶</tspan></text>
+    <line id="axis_grid-8" data-name="axis grid" x1="1130" y1="110" x2="1130" y2="470" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1120 488)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">10⁷</tspan></text>
+    <line id="axis_grid-9" data-name="axis grid" x1="700" y1="470" x2="1130" y2="470" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 658 474)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">10⁻¹³</tspan></text>
+    <line id="axis_grid-10" data-name="axis grid" x1="700" y1="404.545" x2="1130" y2="404.545" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 658 408.545)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">10⁻¹¹</tspan></text>
+    <line id="axis_grid-11" data-name="axis grid" x1="700" y1="339.091" x2="1130" y2="339.091" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 658 343.091)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">10⁻⁹</tspan></text>
+    <line id="axis_grid-12" data-name="axis grid" x1="700" y1="273.636" x2="1130" y2="273.636" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 658 277.636)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">10⁻⁷</tspan></text>
+    <line id="axis_grid-13" data-name="axis grid" x1="700" y1="208.182" x2="1130" y2="208.182" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 658 212.182)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">10⁻⁵</tspan></text>
+    <line id="axis_grid-14" data-name="axis grid" x1="700" y1="142.727" x2="1130" y2="142.727" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 658 146.727)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">10⁻³</tspan></text>
+    <text transform="matrix(1 0 0 1 800 510)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">coordinate / radius</tspan></text>
+    <line id="limit_today" data-name="limit today" x1="700" y1="373.159" x2="1130" y2="373.159" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <line id="limit_proposed" data-name="limit proposed" x1="700" y1="366.218" x2="715.357" y2="362.481" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-2" data-name="limit proposed" x1="715.357" y1="362.481" x2="730.714" y2="357.586" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-3" data-name="limit proposed" x1="730.714" y1="357.586" x2="746.071" y2="351.653" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-4" data-name="limit proposed" x1="746.071" y1="351.653" x2="761.429" y2="344.912" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-5" data-name="limit proposed" x1="761.429" y1="344.912" x2="776.786" y2="337.609" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-6" data-name="limit proposed" x1="776.786" y1="337.609" x2="792.143" y2="329.947" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-7" data-name="limit proposed" x1="792.143" y1="329.947" x2="807.5" y2="322.066" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-8" data-name="limit proposed" x1="807.5" y1="322.066" x2="822.857" y2="314.056" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-9" data-name="limit proposed" x1="822.857" y1="314.056" x2="838.214" y2="305.971" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-10" data-name="limit proposed" x1="838.214" y1="305.971" x2="853.571" y2="297.845" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-11" data-name="limit proposed" x1="853.571" y1="297.845" x2="868.929" y2="289.694" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-12" data-name="limit proposed" x1="868.929" y1="289.694" x2="884.286" y2="281.53" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-13" data-name="limit proposed" x1="884.286" y1="281.53" x2="899.643" y2="273.358" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-14" data-name="limit proposed" x1="899.643" y1="273.358" x2="915" y2="265.182" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-15" data-name="limit proposed" x1="915" y1="265.182" x2="930.357" y2="257.003" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-16" data-name="limit proposed" x1="930.357" y1="257.003" x2="945.714" y2="248.823" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-17" data-name="limit proposed" x1="945.714" y1="248.823" x2="961.071" y2="240.642" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-18" data-name="limit proposed" x1="961.071" y1="240.642" x2="976.429" y2="232.461" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-19" data-name="limit proposed" x1="976.429" y1="232.461" x2="991.786" y2="224.279" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-20" data-name="limit proposed" x1="991.786" y1="224.279" x2="1007.143" y2="216.098" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-21" data-name="limit proposed" x1="1007.143" y1="216.098" x2="1022.5" y2="207.916" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-22" data-name="limit proposed" x1="1022.5" y1="207.916" x2="1037.857" y2="199.734" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-23" data-name="limit proposed" x1="1037.857" y1="199.734" x2="1053.214" y2="191.552" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-24" data-name="limit proposed" x1="1053.214" y1="191.552" x2="1068.571" y2="183.371" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-25" data-name="limit proposed" x1="1068.571" y1="183.371" x2="1083.929" y2="175.189" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-26" data-name="limit proposed" x1="1083.929" y1="175.189" x2="1099.286" y2="167.007" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-27" data-name="limit proposed" x1="1099.286" y1="167.007" x2="1114.643" y2="158.825" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="limit_proposed-28" data-name="limit proposed" x1="1114.643" y1="158.825" x2="1130" y2="150.643" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle id="measured" cx="945.714" cy="367.98" r="4" fill="#1f6fb2"/>
+    <circle id="measured-2" data-name="measured" cx="884.286" cy="402.683" r="4" fill="#1f6fb2"/>
+    <circle id="measured-3" data-name="measured" cx="822.857" cy="427.927" r="4" fill="#1f6fb2"/>
+    <circle id="measured-4" data-name="measured" cx="761.429" cy="465.016" r="4" fill="#1f6fb2"/>
+    <circle id="measured-5" data-name="measured" cx="700" cy="468.138" r="4" fill="#1f6fb2"/>
+    <circle id="measured-6" data-name="measured" cx="1007.143" cy="336.149" r="4" fill="#1f6fb2"/>
+    <circle id="measured-7" data-name="measured" cx="945.714" cy="365.227" r="4" fill="#1f6fb2"/>
+    <circle id="measured-8" data-name="measured" cx="884.286" cy="399.561" r="4" fill="#1f6fb2"/>
+    <circle id="measured-9" data-name="measured" cx="822.857" cy="433.764" r="4" fill="#1f6fb2"/>
+    <circle id="measured-10" data-name="measured" cx="761.429" cy="461.256" r="4" fill="#1f6fb2"/>
+    <circle id="measured-11" data-name="measured" cx="1068.571" cy="304.627" r="4" fill="#1f6fb2"/>
+    <circle id="measured-12" data-name="measured" cx="1007.143" cy="331.218" r="4" fill="#1f6fb2"/>
+    <circle id="measured-13" data-name="measured" cx="945.714" cy="365.867" r="4" fill="#1f6fb2"/>
+    <circle id="measured-14" data-name="measured" cx="884.286" cy="402.314" r="4" fill="#1f6fb2"/>
+    <circle id="measured-15" data-name="measured" cx="822.857" cy="430.682" r="4" fill="#1f6fb2"/>
+    <circle id="measured-16" data-name="measured" cx="1130" cy="267.779" r="4" fill="#1f6fb2"/>
+    <circle id="measured-17" data-name="measured" cx="1068.571" cy="301.181" r="4" fill="#1f6fb2"/>
+    <circle id="measured-18" data-name="measured" cx="1007.143" cy="333.233" r="4" fill="#1f6fb2"/>
+    <circle id="measured-19" data-name="measured" cx="945.714" cy="368.421" r="4" fill="#1f6fb2"/>
+    <circle id="measured-20" data-name="measured" cx="884.286" cy="403.191" r="4" fill="#1f6fb2"/>
+    <circle id="measured-21" data-name="measured" cx="945.714" cy="362.473" r="4" fill="#555555"/>
+    <circle id="measured-22" data-name="measured" cx="884.286" cy="396.837" r="4" fill="#555555"/>
+    <circle id="measured-23" data-name="measured" cx="822.857" cy="428.529" r="4" fill="#555555"/>
+    <circle id="measured-24" data-name="measured" cx="761.429" cy="462.375" r="4" fill="#555555"/>
+    <circle id="measured-25" data-name="measured" cx="700" cy="468.138" r="4" fill="#555555"/>
+    <circle id="measured-26" data-name="measured" cx="1007.143" cy="331.137" r="4" fill="#555555"/>
+    <circle id="measured-27" data-name="measured" cx="945.714" cy="366.537" r="4" fill="#555555"/>
+    <circle id="measured-28" data-name="measured" cx="884.286" cy="401.719" r="4" fill="#555555"/>
+    <circle id="measured-29" data-name="measured" cx="822.857" cy="431.415" r="4" fill="#555555"/>
+    <circle id="measured-30" data-name="measured" cx="761.429" cy="462.375" r="4" fill="#555555"/>
+    <circle id="measured-31" data-name="measured" cx="1068.571" cy="297.092" r="4" fill="#555555"/>
+    <circle id="measured-32" data-name="measured" cx="1007.143" cy="328.411" r="4" fill="#555555"/>
+    <circle id="measured-33" data-name="measured" cx="945.714" cy="363.543" r="4" fill="#555555"/>
+    <circle id="measured-34" data-name="measured" cx="884.286" cy="396.51" r="4" fill="#555555"/>
+    <circle id="measured-35" data-name="measured" cx="822.857" cy="431.415" r="4" fill="#555555"/>
+    <circle id="measured-36" data-name="measured" cx="1130" cy="265.203" r="4" fill="#555555"/>
+    <circle id="measured-37" data-name="measured" cx="1068.571" cy="301.083" r="4" fill="#555555"/>
+    <circle id="measured-38" data-name="measured" cx="1007.143" cy="332.954" r="4" fill="#555555"/>
+    <circle id="measured-39" data-name="measured" cx="945.714" cy="366.935" r="4" fill="#555555"/>
+    <circle id="measured-40" data-name="measured" cx="884.286" cy="396.591" r="4" fill="#555555"/>
+    <circle id="measured-41" data-name="measured" cx="945.714" cy="345.817" r="4" fill="#000000"/>
+    <circle id="measured-42" data-name="measured" cx="884.286" cy="377.051" r="4" fill="#000000"/>
+    <circle id="measured-43" data-name="measured" cx="822.857" cy="411.09" r="4" fill="#000000"/>
+    <circle id="measured-44" data-name="measured" cx="761.429" cy="445.312" r="4" fill="#000000"/>
+    <circle id="measured-45" data-name="measured" cx="700" cy="468.138" r="4" fill="#000000"/>
+    <circle id="measured-46" data-name="measured" cx="1007.143" cy="317.776" r="4" fill="#000000"/>
+    <circle id="measured-47" data-name="measured" cx="945.714" cy="349.582" r="4" fill="#000000"/>
+    <circle id="measured-48" data-name="measured" cx="884.286" cy="381.333" r="4" fill="#000000"/>
+    <circle id="measured-49" data-name="measured" cx="822.857" cy="416.279" r="4" fill="#000000"/>
+    <circle id="measured-50" data-name="measured" cx="761.429" cy="449.876" r="4" fill="#000000"/>
+    <circle id="measured-51" data-name="measured" cx="1068.571" cy="285.305" r="4" fill="#000000"/>
+    <circle id="measured-52" data-name="measured" cx="1007.143" cy="315.522" r="4" fill="#000000"/>
+    <circle id="measured-53" data-name="measured" cx="945.714" cy="349.883" r="4" fill="#000000"/>
+    <circle id="measured-54" data-name="measured" cx="884.286" cy="383.682" r="4" fill="#000000"/>
+    <circle id="measured-55" data-name="measured" cx="822.857" cy="412.288" r="4" fill="#000000"/>
+    <circle id="measured-56" data-name="measured" cx="1130" cy="249.746" r="4" fill="#000000"/>
+    <circle id="measured-57" data-name="measured" cx="1068.571" cy="282.263" r="4" fill="#000000"/>
+    <circle id="measured-58" data-name="measured" cx="1007.143" cy="316.59" r="4" fill="#000000"/>
+    <circle id="measured-59" data-name="measured" cx="945.714" cy="349.493" r="4" fill="#000000"/>
+    <circle id="measured-60" data-name="measured" cx="884.286" cy="382.31" r="4" fill="#000000"/>
+    <text transform="matrix(1 0 0 1 1073.435 391.159)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#000000"><tspan x="0" y="0">limit today</tspan></text>
+    <circle id="key" cx="712.539" cy="127.112" r="4" fill="#1f6fb2"/>
+    <text transform="matrix(1 0 0 1 722.539 131.112)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">as built</tspan></text>
+    <circle id="key-2" data-name="key" cx="712.539" cy="145.112" r="4" fill="#555555"/>
+    <text transform="matrix(1 0 0 1 722.539 149.112)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">after 1 move</tspan></text>
+    <circle id="key-3" data-name="key" cx="712.539" cy="163.112" r="4" fill="#000000"/>
+    <text transform="matrix(1 0 0 1 722.539 167.112)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">after 20 moves</tspan></text>
+    <text transform="matrix(1 0 0 1 896.825 192.567)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f6fb2"><tspan x="0" y="0">proposed limit</tspan></text>
+  </g>
+</svg>
