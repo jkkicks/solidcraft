@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1180" height="560" viewBox="0 0 1180 560">
+  <title>padded-box</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect id="background" x="0" y="0" width="1180" height="560" fill="#ffffff"/>
+    <text transform="matrix(1 0 0 1 30 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">1. The face&apos;s box is padded past its knot span</tspan></text>
+    <text transform="matrix(1 0 0 1 30 64)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">the pad is 2e-6 of the parameter; drawn far wider than it is</tspan></text>
+    <rect id="padded_box" data-name="padded box" x="106" y="116" width="388" height="368" fill="#dce9f5" stroke="#1f6fb2" stroke-width="2" stroke-linejoin="round"/>
+    <rect id="the_face_s_span" data-name="the face&apos;s span" x="140" y="150" width="320" height="300" fill="none" stroke="#000000" stroke-width="2.5" stroke-linejoin="round"/>
+    <line id="knot_line" data-name="knot line" x1="140" y1="100" x2="140" y2="500" fill="none" stroke="#555555" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <line id="knot_line-2" data-name="knot line" x1="460" y1="100" x2="460" y2="500" fill="none" stroke="#555555" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <text transform="matrix(1 0 0 1 110 520)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">knot u = 3</tspan></text>
+    <text transform="matrix(1 0 0 1 430 520)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">knot u = 4</tspan></text>
+    <text transform="matrix(1 0 0 1 210 300)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#000000"><tspan x="0" y="0">the face (one span)</tspan></text>
+    <line id="leader" x1="494" y1="245" x2="477" y2="300" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 500 250)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">next span&apos;s</tspan></text>
+    <text transform="matrix(1 0 0 1 500 267)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">sliver: 2e-6</tspan></text>
+    <text transform="matrix(1 0 0 1 500 284)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">wide, rounded</tspan></text>
+    <text transform="matrix(1 0 0 1 500 301)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">at its</tspan></text>
+    <text transform="matrix(1 0 0 1 500 318)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">coordinates</tspan></text>
+    <text transform="matrix(1 0 0 1 20 250)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">span</tspan></text>
+    <text transform="matrix(1 0 0 1 20 267)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">before</tspan></text>
+    <line id="leader-2" data-name="leader" x1="64" y1="258" x2="123" y2="300" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="divider" x1="630" y1="20" x2="630" y2="540" fill="none" stroke="#999999" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 650 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">2. Least radius the shell finds on each wall, mm</tspan></text>
+    <text transform="matrix(1 0 0 1 650 64)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">4 walls, at each distance from the origin; the true least radius is 0.072</tspan></text>
+    <line id="axis_grid" data-name="axis grid" x1="700" y1="460" x2="1130" y2="460" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 656 464)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">0.00</tspan></text>
+    <line id="axis_grid-2" data-name="axis grid" x1="700" y1="375" x2="1130" y2="375" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 656 379)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">0.02</tspan></text>
+    <line id="axis_grid-3" data-name="axis grid" x1="700" y1="290" x2="1130" y2="290" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 656 294)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">0.04</tspan></text>
+    <line id="axis_grid-4" data-name="axis grid" x1="700" y1="205" x2="1130" y2="205" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 656 209)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">0.06</tspan></text>
+    <line id="axis_grid-5" data-name="axis grid" x1="700" y1="120" x2="1130" y2="120" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 656 124)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">0.08</tspan></text>
+    <line id="axis_grid-6" data-name="axis grid" x1="696.721" y1="120" x2="696.721" y2="460" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 682.721 478)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">0</tspan></text>
+    <line id="axis_grid-7" data-name="axis grid" x1="771.667" y1="120" x2="771.667" y2="460" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 757.667 478)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">100</tspan></text>
+    <line id="axis_grid-8" data-name="axis grid" x1="915" y1="120" x2="915" y2="460" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 901 478)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">1,000</tspan></text>
+    <line id="axis_grid-9" data-name="axis grid" x1="983.387" y1="120" x2="983.387" y2="460" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 969.387 478)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">3,000</tspan></text>
+    <line id="axis_grid-10" data-name="axis grid" x1="1058.333" y1="120" x2="1058.333" y2="460" fill="none" stroke="#999999" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1044.333 478)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">10,000</tspan></text>
+    <text transform="matrix(1 0 0 1 860 500)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">distance from the origin</tspan></text>
+    <line id="own_span" data-name="own span" x1="696.721" y1="154" x2="1126.721" y2="154" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle id="padded_box-2" data-name="padded box" cx="688.763" cy="155.908" r="4" fill="#000000"/>
+    <circle id="padded_box-3" data-name="padded box" cx="694.18" cy="154" r="4" fill="#000000"/>
+    <circle id="padded_box-4" data-name="padded box" cx="699.162" cy="154" r="4" fill="#000000"/>
+    <circle id="padded_box-5" data-name="padded box" cx="703.775" cy="154" r="4" fill="#000000"/>
+    <circle id="padded_box-6" data-name="padded box" cx="763.709" cy="154" r="4" fill="#000000"/>
+    <circle id="padded_box-7" data-name="padded box" cx="769.126" cy="154" r="4" fill="#000000"/>
+    <circle id="padded_box-8" data-name="padded box" cx="774.108" cy="158.612" r="4" fill="#000000"/>
+    <circle id="padded_box-9" data-name="padded box" cx="778.721" cy="166.448" r="4" fill="#000000"/>
+    <circle id="padded_box-10" data-name="padded box" cx="907.043" cy="223.079" r="4" fill="#000000"/>
+    <circle id="padded_box-11" data-name="padded box" cx="912.459" cy="169.034" r="4" fill="#000000"/>
+    <circle id="padded_box-12" data-name="padded box" cx="917.441" cy="234.389" r="4" fill="#000000"/>
+    <circle id="padded_box-13" data-name="padded box" cx="922.055" cy="154" r="4" fill="#000000"/>
+    <circle id="padded_box-14" data-name="padded box" cx="975.43" cy="154" r="4" fill="#000000"/>
+    <circle id="padded_box-15" data-name="padded box" cx="980.846" cy="154" r="4" fill="#000000"/>
+    <circle id="padded_box-16" data-name="padded box" cx="985.829" cy="291.75" r="4" fill="#000000"/>
+    <circle id="padded_box-17" data-name="padded box" cx="990.442" cy="165.044" r="4" fill="#000000"/>
+    <circle id="padded_box-18" data-name="padded box" cx="1050.376" cy="347.948" r="4" fill="#000000"/>
+    <circle id="padded_box-19" data-name="padded box" cx="1055.792" cy="317.876" r="4" fill="#000000"/>
+    <circle id="padded_box-20" data-name="padded box" cx="1060.775" cy="154" r="4" fill="#000000"/>
+    <circle id="padded_box-21" data-name="padded box" cx="1065.388" cy="360.876" r="4" fill="#000000"/>
+    <text transform="matrix(1 0 0 1 714.629 144)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f6fb2"><tspan x="0" y="0">over the face&apos;s own span: 0.072 everywhere</tspan></text>
+    <circle id="key" cx="714.629" cy="409" r="4" fill="#000000"/>
+    <text transform="matrix(1 0 0 1 724.629 413)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000"><tspan x="0" y="0">over the padded box</tspan></text>
+  </g>
+</svg>
