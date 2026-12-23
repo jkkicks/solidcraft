@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1180" height="580" viewBox="0 0 1180 580">
+  <title>creased-corner</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect id="background" x="0" y="0" width="1180" height="580" fill="#ffffff"/>
+    <text transform="matrix(1 0 0 1 30 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">1. The corner wall&apos;s surface, seen along the extrusion</tspan></text>
+    <text transform="matrix(1 0 0 1 30 64)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">one cubic spline over three spans, knots 0, 1, 2, 3 (corner 0.2 by 0.12); the face is the middle span</tspan></text>
+    <line id="wall_beside_the_corner" data-name="wall beside the corner" x1="290" y1="440" x2="83" y2="440" fill="none" stroke="#999999" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <line id="wall_beside_the_corner-2" data-name="wall beside the corner" x1="520" y1="302" x2="520" y2="129.5" fill="none" stroke="#999999" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <path id="span_0_to_1__beyond_the_face" data-name="span 0 to 1, beyond the face" d="M60 509 C136.667 470.667 213.333 447.667 290 440" fill="none" stroke="#999999" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="span_2_to_3__beyond_the_face" data-name="span 2 to 3, beyond the face" d="M520 302 C515.4 256 501.6 210 478.6 164" fill="none" stroke="#999999" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="face__span_1_to_2" data-name="face, span 1 to 2" d="M290 440 C428 440 520 384.8 520 302" fill="none" stroke="#1f6fb2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle id="u___0" data-name="u = 0" cx="60" cy="509" r="4" fill="#000000"/>
+    <text transform="matrix(1 0 0 1 72 523)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">u = 0</tspan></text>
+    <circle id="u___1" data-name="u = 1" cx="290" cy="440" r="4" fill="#000000"/>
+    <text transform="matrix(1 0 0 1 276 466)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">u = 1</tspan></text>
+    <circle id="u___2" data-name="u = 2" cx="520" cy="302" r="4" fill="#000000"/>
+    <text transform="matrix(1 0 0 1 536 308)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">u = 2</tspan></text>
+    <circle id="u___3" data-name="u = 3" cx="478.6" cy="164" r="4" fill="#000000"/>
+    <text transform="matrix(1 0 0 1 420.6 164)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">u = 3</tspan></text>
+    <text transform="matrix(1 0 0 1 300 300)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the face</tspan></text>
+    <text transform="matrix(1 0 0 1 300 317)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">tangent to both</tspan></text>
+    <text transform="matrix(1 0 0 1 300 334)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">walls beside it</tspan></text>
+    <text transform="matrix(1 0 0 1 60 190)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">continued sides</tspan></text>
+    <text transform="matrix(1 0 0 1 60 207)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">part of the surface, not of the face;</tspan></text>
+    <text transform="matrix(1 0 0 1 60 224)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">they leave the walls&apos; lines (dashed)</tspan></text>
+    <text transform="matrix(1 0 0 1 60 241)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">by 5.7 degrees at u = 1 and u = 2</tspan></text>
+    <line id="leader" x1="340" y1="342" x2="405" y2="432.87" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="leader-2" data-name="leader" x1="150" y1="250" x2="209.5" y2="449.775" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="leader-3" data-name="leader" x1="275" y1="206" x2="505.625" y2="221.5" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="divider" x1="620" y1="20" x2="620" y2="565" fill="none" stroke="#999999" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 645 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">2. The offset by 0.02 at the edge u = 2</tspan></text>
+    <text transform="matrix(1 0 0 1 645 64)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">the marked edge enlarged; every point as the kernel evaluates it</tspan></text>
+    <line id="wall_beside_the_corner-3" data-name="wall beside the corner" x1="750" y1="330" x2="750" y2="141.5" fill="none" stroke="#999999" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <path id="face" d="M740.649 481.557 C746.854 432.016 750 381.48 750 330" fill="none" stroke="#1f6fb2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="continued_side" data-name="continued side" d="M750 330 C744.02 270.2 736.665 210.4 727.934 150.6" fill="none" stroke="#999999" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="offset_along_the_face_s_normal" data-name="offset along the face&apos;s normal">
+      <g>
+        <path d="M750 329 L1006 329 C1006.552 329 1007 329.448 1007 330 C1007 330.552 1006.552 331 1006 331 L750 331 C749.448 331 749 330.552 749 330 C749 329.448 749.448 329 750 329" fill="#1f6fb2"/>
+        <path d="M1010 330 L1002 334 L1002 326 Z" fill="#1f6fb2"/>
+      </g>
+    </g>
+    <g id="offset_the_whole_surface_gives" data-name="offset the whole surface gives">
+      <g>
+        <path d="M749.925 329.254 L1005.65 303.681 C1006.062 303.64 1006.43 303.941 1006.471 304.353 C1006.512 304.765 1006.211 305.133 1005.799 305.174 L750.075 330.746 C749.662 330.787 749.295 330.487 749.254 330.075 C749.213 329.662 749.513 329.295 749.925 329.254" fill="#000000"/>
+        <path d="M1008.71 304.129 L1003.038 307.711 L1002.441 301.741 Z" fill="#000000"/>
+      </g>
+    </g>
+    <circle id="edge" cx="750" cy="330" r="4" fill="#000000"/>
+    <text transform="matrix(1 0 0 1 694 335)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">u = 2</tspan></text>
+    <text transform="matrix(1 0 0 1 662 435)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">the face</tspan></text>
+    <text transform="matrix(1 0 0 1 628 195)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">continued side</tspan></text>
+    <text transform="matrix(1 0 0 1 764 162)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">the wall beside the corner (dashed)</tspan></text>
+    <text transform="matrix(1 0 0 1 816 356)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#000000"><tspan x="0" y="0">on the piece: (0.02, 0)</tspan></text>
+    <text transform="matrix(1 0 0 1 816 374)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">along the face&apos;s own normal</tspan></text>
+    <text transform="matrix(1 0 0 1 816 268)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#000000"><tspan x="0" y="0">on the whole surface: (0.01990, 0.00199)</tspan></text>
+    <text transform="matrix(1 0 0 1 816 286)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">the normal of the span past the knot</tspan></text>
+    <line id="gap" x1="1028" y1="330" x2="1028" y2="304.129" fill="none" stroke="#555555" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="gap-2" data-name="gap" x1="1023" y1="330" x2="1033" y2="330" fill="none" stroke="#555555" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="gap-3" data-name="gap" x1="1023" y1="304.129" x2="1033" y2="304.129" fill="none" stroke="#555555" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1038 322.065)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">0.00199</tspan></text>
+    <text transform="matrix(1 0 0 1 645 538)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">The face&apos;s offset edge misses its neighbour&apos;s by 0.00199, a tenth of the wall.</tspan></text>
+    <text transform="matrix(1 0 0 1 645 558)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">Kept to the piece between the creases, the surface has only the face&apos;s normal there.</tspan></text>
+  </g>
+</svg>
