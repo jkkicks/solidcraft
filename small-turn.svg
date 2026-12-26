@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1180" height="560" viewBox="0 0 1180 560">
+  <title>small-turn</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect id="background" x="0" y="0" width="1180" height="560" fill="#ffffff"/>
+    <text transform="matrix(1 0 0 1 30 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">1. A face&apos;s edge where the surface turns</tspan></text>
+    <text transform="matrix(1 0 0 1 30 64)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">seen along the edge; the turn is drawn at 12 degrees so that it shows</tspan></text>
+    <line id="face__up_to_the_knot" data-name="face, up to the knot" x1="70" y1="330" x2="300" y2="330" fill="none" stroke="#1f6fb2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="surface_beyond_the_face" data-name="surface beyond the face" x1="300" y1="330" x2="524.974" y2="377.82" fill="none" stroke="#999999" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="the_face_s_line_continued" data-name="the face&apos;s line continued" x1="300" y1="330" x2="530" y2="330" fill="none" stroke="#999999" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <path id="turn" d="M420 330 C420 338.385 419.121 346.747 417.378 354.949" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 428 348)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">theta</tspan></text>
+    <g id="offset_along_the_face_s_normal" data-name="offset along the face&apos;s normal">
+      <g>
+        <path d="M299 330 L299 184 C299 183.448 299.448 183 300 183 C300.552 183 301 183.448 301 184 L301 330 C301 330.552 300.552 331 300 331 C299.448 331 299 330.552 299 330" fill="#1f6fb2"/>
+        <path d="M300 180 L304 188 L296 188 Z" fill="#1f6fb2"/>
+      </g>
+    </g>
+    <g id="offset_along_the_normal_beyond_the_knot" data-name="offset along the normal beyond the knot">
+      <g>
+        <path d="M299.266 329.844 L329.829 186.056 C329.916 185.651 330.314 185.393 330.719 185.479 C331.124 185.565 331.383 185.963 331.297 186.368 L300.734 330.156 C300.647 330.561 300.249 330.82 299.844 330.734 C299.439 330.647 299.18 330.249 299.266 329.844" fill="#000000"/>
+        <path d="M331.187 183.278 L332.874 189.77 L327.005 188.523 Z" fill="#000000"/>
+      </g>
+    </g>
+    <circle id="edge_at_the_knot" data-name="edge at the knot" cx="300" cy="330" r="4" fill="#000000"/>
+    <text transform="matrix(1 0 0 1 266 356)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">the knot</tspan></text>
+    <text transform="matrix(1 0 0 1 70 356)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">the face</tspan></text>
+    <text transform="matrix(1 0 0 1 374.974 407.82)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">the surface beyond the face</tspan></text>
+    <text transform="matrix(1 0 0 1 150 184)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">offset by d</tspan></text>
+    <text transform="matrix(1 0 0 1 150 201)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">along the face&apos;s normal</tspan></text>
+    <text transform="matrix(1 0 0 1 345.187 187.278)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">along the normal</tspan></text>
+    <text transform="matrix(1 0 0 1 345.187 204.278)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">beyond the knot</tspan></text>
+    <line id="gap" x1="300" y1="158" x2="331.187" y2="158" fill="none" stroke="#555555" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="gap_end" data-name="gap end" x1="300" y1="153" x2="300" y2="163" fill="none" stroke="#555555" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="gap_end-2" data-name="gap end" x1="331.187" y1="153" x2="331.187" y2="163" fill="none" stroke="#555555" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 315.593 146)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#000000" text-anchor="middle"><tspan x="0" y="0">gap 2 |d| sin(theta / 2)</tspan></text>
+    <text transform="matrix(1 0 0 1 30 470)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">Offset as one surface, the face&apos;s edge takes the normal beyond the knot</tspan></text>
+    <text transform="matrix(1 0 0 1 30 490)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">and misses its neighbour&apos;s offset edge by the gap. At d = 0.02 a turn of 0.05</tspan></text>
+    <text transform="matrix(1 0 0 1 30 510)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">degrees opens 1.7e-5, 35 times the offset&apos;s tolerance of 5e-7.</tspan></text>
+    <line id="divider" x1="600" y1="20" x2="600" y2="545" fill="none" stroke="#999999" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 625 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">2. Which turns are refused</tspan></text>
+    <text transform="matrix(1 0 0 1 625 64)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">turn at the knot, degrees, on a log scale</tspan></text>
+    <rect id="refused_band_at_d___0.02" data-name="refused band at d = 0.02" x="837.017" y="210" width="218.194" height="90" fill="#dce9f5"/>
+    <line id="axis" x1="640" y1="300" x2="1150" y2="300" fill="none" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="tick" x1="640" y1="300" x2="640" y2="306" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 640 322)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="11" fill="#555555" text-anchor="middle"><tspan x="0" y="0">1e-6</tspan></text>
+    <line id="tick-2" data-name="tick" x1="712.857" y1="300" x2="712.857" y2="306" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 712.857 322)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="11" fill="#555555" text-anchor="middle"><tspan x="0" y="0">1e-5</tspan></text>
+    <line id="tick-3" data-name="tick" x1="785.714" y1="300" x2="785.714" y2="306" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 785.714 322)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="11" fill="#555555" text-anchor="middle"><tspan x="0" y="0">1e-4</tspan></text>
+    <line id="tick-4" data-name="tick" x1="858.571" y1="300" x2="858.571" y2="306" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 858.571 322)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="11" fill="#555555" text-anchor="middle"><tspan x="0" y="0">1e-3</tspan></text>
+    <line id="tick-5" data-name="tick" x1="931.429" y1="300" x2="931.429" y2="306" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 931.429 322)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="11" fill="#555555" text-anchor="middle"><tspan x="0" y="0">1e-2</tspan></text>
+    <line id="tick-6" data-name="tick" x1="1004.286" y1="300" x2="1004.286" y2="306" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1004.286 322)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="11" fill="#555555" text-anchor="middle"><tspan x="0" y="0">1e-1</tspan></text>
+    <line id="tick-7" data-name="tick" x1="1077.143" y1="300" x2="1077.143" y2="306" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1077.143 322)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="11" fill="#555555" text-anchor="middle"><tspan x="0" y="0">1</tspan></text>
+    <line id="tick-8" data-name="tick" x1="1150" y1="300" x2="1150" y2="306" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1150 322)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="11" fill="#555555" text-anchor="middle"><tspan x="0" y="0">10</tspan></text>
+    <line id="offset_s_bound" data-name="offset&apos;s bound" x1="713.172" y1="200" x2="713.172" y2="300" fill="none" stroke="#555555" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <line id="offset_s_bound-2" data-name="offset&apos;s bound" x1="713.172" y1="330" x2="713.172" y2="344" fill="none" stroke="#555555" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <text transform="matrix(1 0 0 1 713.172 360)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#000000" text-anchor="middle"><tspan x="0" y="0">1.0e-5</tspan></text>
+    <text transform="matrix(1 0 0 1 713.172 377)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="11" fill="#555555" text-anchor="middle"><tspan x="0" y="0">offset joins below, d = 1</tspan></text>
+    <line id="offset_s_bound-3" data-name="offset&apos;s bound" x1="837.017" y1="200" x2="837.017" y2="300" fill="none" stroke="#555555" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <line id="offset_s_bound-4" data-name="offset&apos;s bound" x1="837.017" y1="330" x2="837.017" y2="384" fill="none" stroke="#555555" stroke-linejoin="round" stroke-dasharray="6 5"/>
+    <text transform="matrix(1 0 0 1 837.017 400)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#000000" text-anchor="middle"><tspan x="0" y="0">5.1e-4</tspan></text>
+    <text transform="matrix(1 0 0 1 837.017 417)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="11" fill="#555555" text-anchor="middle"><tspan x="0" y="0">offset joins below, d = 0.02</tspan></text>
+    <line id="reader_s_threshold" data-name="reader&apos;s threshold" x1="1055.211" y1="200" x2="1055.211" y2="300" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="reader_s_threshold-2" data-name="reader&apos;s threshold" x1="1077.143" y1="200" x2="1077.143" y2="300" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 1065.857 162)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555" text-anchor="middle"><tspan x="0" y="0">main&apos;s reader cuts</tspan></text>
+    <text transform="matrix(1 0 0 1 1065.857 177)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555" text-anchor="middle"><tspan x="0" y="0">from 0.5 to 1 on</tspan></text>
+    <line id="leader" x1="1065.857" y1="182" x2="1065.857" y2="198" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle id="swept_turn_0.05" data-name="swept turn 0.05" cx="982.354" cy="270" r="4" fill="#000000"/>
+    <circle id="swept_turn_0.1" data-name="swept turn 0.1" cx="1004.286" cy="270" r="4" fill="#000000"/>
+    <circle id="swept_turn_0.2" data-name="swept turn 0.2" cx="1026.218" cy="270" r="4" fill="#000000"/>
+    <circle id="swept_turn_0.3" data-name="swept turn 0.3" cx="1039.047" cy="270" r="4" fill="#000000"/>
+    <circle id="swept_turn_0.38" data-name="swept turn 0.38" cx="1046.527" cy="270" r="4" fill="#000000"/>
+    <circle id="swept_turn_0.5" data-name="swept turn 0.5" cx="1055.211" cy="270" r="4" fill="#000000"/>
+    <circle id="swept_turn_0.75" data-name="swept turn 0.75" cx="1068.04" cy="270" r="4" fill="#000000"/>
+    <text transform="matrix(1 0 0 1 946.114 230)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle"><tspan x="0" y="0">main keeps the face whole;</tspan></text>
+    <text transform="matrix(1 0 0 1 946.114 245)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#000000" text-anchor="middle"><tspan x="0" y="0">Shell refuses</tspan></text>
+    <text transform="matrix(1 0 0 1 972.354 274)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="11" fill="#555555" text-anchor="end"><tspan x="0" y="0">swept</tspan></text>
+    <text transform="matrix(1 0 0 1 625 470)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">On main the reader cuts a face to its own piece only where the kernel reads</tspan></text>
+    <text transform="matrix(1 0 0 1 625 490)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">a crease. This change also cuts at each knot of the degree&apos;s multiplicity,</tspan></text>
+    <text transform="matrix(1 0 0 1 625 510)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#000000"><tspan x="0" y="0">whatever the turn, so the band is cut too, and so is a turn of 0.</tspan></text>
+  </g>
+</svg>
