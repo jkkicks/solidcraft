@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1180" height="620" viewBox="0 0 1180 620">
+  <title>placement-a</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect id="background" x="0" y="0" width="1180" height="620" fill="#ffffff"/>
+    <text transform="matrix(1 0 0 1 30 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">Where the root search at the corner starts</tspan></text>
+    <text transform="matrix(1 0 0 1 30 64)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">the bore&apos;s net along its bottom rim (u = 1); v = 0 and v = 1 are one seam line</tspan></text>
+    <line id="rim_u___1__v_in__0__1_" data-name="rim u = 1, v in [0, 1]" x1="110" y1="230" x2="600" y2="230" fill="none" stroke="#1f6fb2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="the_net_s_extension_past_v___0" data-name="the net&apos;s extension past v = 0" x1="51.2" y1="230" x2="110" y2="230" fill="none" stroke="#999999" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+    <line id="knot_station_v___0.0" data-name="knot station v = 0.0" x1="110" y1="223" x2="110" y2="237" fill="none" stroke="#555555" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="knot_station_v___0.125" data-name="knot station v = 0.125" x1="171.25" y1="223" x2="171.25" y2="237" fill="none" stroke="#555555" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="knot_station_v___0.25" data-name="knot station v = 0.25" x1="232.5" y1="223" x2="232.5" y2="237" fill="none" stroke="#555555" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="knot_station_v___0.375" data-name="knot station v = 0.375" x1="293.75" y1="223" x2="293.75" y2="237" fill="none" stroke="#555555" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="knot_station_v___0.5" data-name="knot station v = 0.5" x1="355" y1="223" x2="355" y2="237" fill="none" stroke="#555555" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="knot_station_v___0.625" data-name="knot station v = 0.625" x1="416.25" y1="223" x2="416.25" y2="237" fill="none" stroke="#555555" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="knot_station_v___0.75" data-name="knot station v = 0.75" x1="477.5" y1="223" x2="477.5" y2="237" fill="none" stroke="#555555" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="knot_station_v___0.875" data-name="knot station v = 0.875" x1="538.75" y1="223" x2="538.75" y2="237" fill="none" stroke="#555555" stroke-linecap="round" stroke-linejoin="round"/>
+    <line id="knot_station_v___1.0" data-name="knot station v = 1.0" x1="600" y1="223" x2="600" y2="237" fill="none" stroke="#555555" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 118 288)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">v = 0</tspan></text>
+    <text transform="matrix(1 0 0 1 600 288)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555" text-anchor="middle"><tspan x="0" y="0">v = 1</tspan></text>
+    <text transform="matrix(1 0 0 1 355 258)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555" text-anchor="middle"><tspan x="0" y="0">0.5</tspan></text>
+    <line id="seam" x1="110" y1="190" x2="110" y2="270" fill="none" stroke="#555555" stroke-linejoin="round" stroke-dasharray="3 3"/>
+    <line id="seam-2" data-name="seam" x1="600" y1="190" x2="600" y2="270" fill="none" stroke="#555555" stroke-linejoin="round" stroke-dasharray="3 3"/>
+    <text transform="matrix(1 0 0 1 355 178)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555" text-anchor="middle"><tspan x="0" y="0">the seam: v = 0 and v = 1 are the same points of the bore</tspan></text>
+    <circle id="corner_at_v___0.9573" data-name="corner at v = 0.9573" cx="579.077" cy="230" r="4" fill="#000000"/>
+    <line id="leader" x1="407.8" y1="305" x2="579.077" y2="234" fill="none" stroke="#999999" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text transform="matrix(1 0 0 1 413.8 310)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">the corner: bore, y = 0.5, z = -3</tspan></text>
+    <text transform="matrix(1 0 0 1 413.8 327)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">on the rim at v = 0.9573</tspan></text>
+    <text transform="matrix(1 0 0 1 110 117)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#000000"><tspan x="0" y="0">x 10: the station (1, 1) is nearer, by 2e-15</tspan></text>
+    <g id="from_v___1_to_the_root" data-name="from v = 1 to the root">
+      <g>
+        <path d="M599 220 L599 143 L600 144 L582.077 144 L583.077 143 L583.077 216 C583.077 216.552 582.629 217 582.077 217 C581.525 217 581.077 216.552 581.077 216 L581.077 143 C581.077 142.448 581.525 142 582.077 142 L600 142 C600.552 142 601 142.448 601 143 L601 220 C601 220.552 600.552 221 600 221 C599.448 221 599 220.552 599 220" fill="#1f6fb2"/>
+        <path d="M582.077 220 L578.077 212 L586.077 212 Z" fill="#1f6fb2"/>
+      </g>
+    </g>
+    <text transform="matrix(1 0 0 1 217.8 139)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">descent walks to v = 0.957; Newton&apos;s root 0.9594, residual 4e-16: proved</tspan></text>
+    <text transform="matrix(1 0 0 1 110 410)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#000000"><tspan x="0" y="0">diag 10: the station (1, 0) is nearer, by 2e-15</tspan></text>
+    <g id="the_descent_s_step_to_v___-0.044" data-name="the descent&apos;s step to v = -0.044">
+      <g>
+        <path d="M115 240 L115 380 C115 380.552 114.552 381 114 381 L88.44 381 C87.888 381 87.44 380.552 87.44 380 L87.44 244 C87.44 243.448 87.888 243 88.44 243 C88.992 243 89.44 243.448 89.44 244 L89.44 380 L88.44 379 L114 379 L113 380 L113 240 C113 239.448 113.448 239 114 239 C114.552 239 115 239.448 115 240" fill="#000000"/>
+        <path d="M88.44 240 L92.44 248 L84.44 248 Z" fill="#000000"/>
+      </g>
+    </g>
+    <g id="clamped_back_to_v___0" data-name="clamped back to v = 0">
+      <g>
+        <path d="M88.44 211.25 L105 211.25 C105.414 211.25 105.75 211.586 105.75 212 C105.75 212.414 105.414 212.75 105 212.75 L88.44 212.75 C88.026 212.75 87.69 212.414 87.69 212 C87.69 211.586 88.026 211.25 88.44 211.25" fill="#000000"/>
+        <path d="M108 212 L102 215 L102 209 Z" fill="#000000"/>
+      </g>
+    </g>
+    <text transform="matrix(1 0 0 1 70.8 432)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">the descent&apos;s step to v = -0.044 is clamped back to v = 0 (net.rs:1587): Newton starts</tspan></text>
+    <text transform="matrix(1 0 0 1 70.8 448)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">at the station, 15 degrees from the root; steps 0.042, then 0.060; stops as settled,</tspan></text>
+    <text transform="matrix(1 0 0 1 70.8 464)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">residual 0.065 (the same from v = 1, one turn on); Krawczyk&apos;s test fails; refused</tspan></text>
+    <text transform="matrix(1 0 0 1 700 40)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#000000"><tspan x="0" y="0">Refused calls of the sweep</tspan></text>
+    <text transform="matrix(1 0 0 1 700 64)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">70 placements and quadrants x 23 calls; every body built is valid</tspan></text>
+    <text transform="matrix(1 0 0 1 700 80)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">(the second -0.1 runs only where the first built: 1597 calls on main)</tspan></text>
+    <text transform="matrix(1 0 0 1 700 120)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">main</tspan></text>
+    <rect id="bar_main" data-name="bar main" x="700" y="130" width="400" height="22" fill="#1f6fb2"/>
+    <text transform="matrix(1 0 0 1 1108 147)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#555555"><tspan x="0" y="0">654 of 1597</tspan></text>
+    <text transform="matrix(1 0 0 1 700 190)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">A. Newton again while its residual halves</tspan></text>
+    <rect id="bar_A._Newton_again_while_its_residual_halves" data-name="bar A. Newton again while its residual halves" x="700" y="200" width="51.376" height="22" fill="#dce9f5"/>
+    <text transform="matrix(1 0 0 1 759.376 217)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#555555"><tspan x="0" y="0">84 of 1610</tspan></text>
+    <text transform="matrix(1 0 0 1 700 260)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">B. partials centred for every net</tspan></text>
+    <rect id="bar_B._partials_centred_for_every_net" data-name="bar B. partials centred for every net" x="700" y="270" width="206.728" height="22" fill="#dce9f5"/>
+    <text transform="matrix(1 0 0 1 914.728 287)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#555555"><tspan x="0" y="0">338 of 1597</tspan></text>
+    <text transform="matrix(1 0 0 1 700 330)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">C. predictor on open nets</tspan></text>
+    <rect id="bar_C._predictor_on_open_nets" data-name="bar C. predictor on open nets" x="700" y="340" width="379.205" height="22" fill="#dce9f5"/>
+    <text transform="matrix(1 0 0 1 1087.205 357)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#555555"><tspan x="0" y="0">620 of 1597</tspan></text>
+    <text transform="matrix(1 0 0 1 700 400)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="14" fill="#000000"><tspan x="0" y="0">A, B and C</tspan></text>
+    <text transform="matrix(1 0 0 1 708 427)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="13" fill="#555555"><tspan x="0" y="0">0 of 1610</tspan></text>
+    <text transform="matrix(1 0 0 1 700 480)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">Each change alone leaves refusals the others remove. Volumes agree</tspan></text>
+    <text transform="matrix(1 0 0 1 700 496)" x="0" y="0" xml:space="preserve" font-family="Helvetica, sans-serif" font-size="12" fill="#555555"><tspan x="0" y="0">across placements within 1.4e-10 on main; main against A, B and C, 1.0e-10.</tspan></text>
+  </g>
+</svg>
